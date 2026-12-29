@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Makes every page of the Snug Harbor Games website. Change words here, then run: python3 tools/build.py
-tools/facts.json holds the For grown-ups words copied from My Town. When that page changes in the game, change it here too."""
+tools/facts.json holds the For grown-ups words copied from My Town (p: the Colorado standards) and the national standards (us), shown by the flag that is picked. When that page changes in the game, change it here too."""
 import json, os, html
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://snug-harbor-games.github.io'   # change here if the site gets its own address
@@ -13,7 +13,7 @@ CHECK = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 11 L8.5 15.5 L1
 PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 L20 12 L6 20 Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></svg>'
 # The whole site is for grown-ups. Each game has ONE page (/games/<name>/) with what kids do, what they learn and how it works;
 # a new game gets a card on Home and its own page, and the menu stays the same.
-NAV = [('/#games', 'Our games'), ('/privacy/', 'Safety and privacy'), ('/#about', 'About')] + ([('/contact/', 'Contact')] if CONTACT else [])   # no Contact page until there is a key
+NAV = [('/#games', 'Our games'), ('/privacy/', 'Safety and privacy'), ('/about/', 'About')] + ([('/contact/', 'Contact')] if CONTACT else [])   # no Contact page until there is a key
 
 def page(path, title, desc, body, share='share.jpg', extra='', index=True):
     url = BASE + path
@@ -47,7 +47,7 @@ def page(path, title, desc, body, share='share.jpg', extra='', index=True):
 <main id="main">
 {body}
 </main>
-<footer><p><b>Snug Harbor Games</b></p><p>Free learning games for kids. No ads.</p><p class="links"><a href="/#games">Our games</a><a href="/privacy/">Safety and privacy</a><a href="/#about">About</a>{'<a href="/contact/">Contact</a>' if CONTACT else ""}</p></footer>
+<footer><p><b>Snug Harbor Games</b></p><p>Free learning games for kids. No ads.</p><p class="links"><a href="/#games">Our games</a><a href="/privacy/">Safety and privacy</a><a href="/about/">About</a>{'<a href="/contact/">Contact</a>' if CONTACT else ""}</p></footer>
 </body>
 </html>
 '''
@@ -77,23 +77,32 @@ page('/', 'Snug Harbor Games | Free learning games for kids', 'Free online games
 </section>
 <section class="tint" id="about"><div class="wrap words"><h2>About Snug Harbor</h2>
 <p>Snug Harbor makes free educational games for children. Our games are designed by educators, for learning at home, at school and after school.</p>
-<p>Children learn best by doing. In every Snug Harbor game, they solve problems, make their own choices and practice real skills at their own pace.</p>
-<p>All of our games follow the same standards: no ads, no purchases and no collecting information about your child.</p>
-<p class="btns">{btn('/privacy/', 'Safety and privacy', 'yellow')}</p></div></section>
+<p class="btns">{btn('/about/', 'More about us', 'yellow')}</p></div></section>
 ''', extra=ld({'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Snug Harbor Games', 'alternateName': ['Snug Harbor', 'snug-harbor-games.github.io'], 'url': BASE + '/'})
  + ld({'@context': 'https://schema.org', '@type': 'Organization', 'name': 'Snug Harbor Games', 'url': BASE + '/', 'logo': BASE + '/icon-192.png'}))
+
+# ---- About: its own page, so the word About always opens something (on Home it only jumped to words already on the screen; Mac, Dec 29, 2026)
+page('/about/', 'About | Snug Harbor Games', 'Snug Harbor Games makes free educational games for children, designed by educators. No ads, no purchases and no collecting information about your child.', f'''
+<section class="hero"><div class="wrap center"><h1>About Snug Harbor</h1><p class="big">Free educational games for children.</p></div></section>
+<section class="wrap"><div class="card about">{pic('moon', 'A black dog asleep on a crescent moon by a lighthouse', 440, 473, False)}<div>
+<p>Snug Harbor makes free educational games for children. Our games are designed by educators, for learning at home, at school and after school.</p>
+<p>Children learn best by doing. In every Snug Harbor game, they solve problems, make their own choices and practice real skills at their own pace.</p>
+<p>All of our games follow the same standards: no ads, no purchases and no collecting information about your child.</p></div></div>
+{yes(PROMISES)}
+<p class="btns">{btn('/#games', 'Our games', 'green')}{btn('/privacy/', 'Safety and privacy', 'yellow')}</p></section>
+''')
 
 # What kids learn and what they will see, from the game's For grown-ups page
 names = ['Kindergarten', '1st grade', '2nd grade', '3rd grade']
 icon = lambda h: f'<img src="/img/a-{slug(h)}.webp" alt="" loading="lazy">'
 areas = ''.join(f'<li class="card">{icon(a["h"])}<div><h3>{e(a["h"])}</h3><ul>{"".join(f"<li>{e(l)}</li>" for l in a["li"])}</ul></div></li>' for a in F['areas'])
-grade = lambda g: ''.join(f'<li class="card">{icon(a["h"])}<div><h3>{e(a["h"])}</h3><p>{a["p"][0]}</p><p class="std">{a["p"][1]}</p><p class="std">{a["p"][2]}</p></div></li>' for a in g)
+grade = lambda g: ''.join(f'<li class="card">{icon(a["h"])}<div><h3>{e(a["h"])}</h3><p>{a["p"][0]}</p><div class="us"><p class="std"><b>{a["us"][0]}, {a["us"][1]}</b><br>{a["us"][2]}</p></div><div class="co"><p class="std">{a["p"][1]}</p><p class="std">{a["p"][2]}</p></div></div></li>' for a in g)
 SAFE = dict(F['safe'])
 note = lambda *hs: ''.join(f'<div class="card"><h3>{e(h)}</h3><ul>{"".join(f"<li>{e(l)}</li>" for l in SAFE[h])}</ul></div>' for h in hs)
 
 # ---- My Town
 shots = [('play-vet', 'Vet Clinic', 'Feed, weigh, brush and bathe cats and dogs.', 'The Vet Clinic, with cats and dogs waiting for care'),
- ('play-cafe', 'Community Cafe', 'Follow a recipe: measure, mix and bake.', 'A chocolate cake recipe with flour, sugar, eggs and a mixing bowl'),
+ ('play-cafe', 'Community Cafe', 'Follow a recipe: measure, mix and bake.', 'A cupcake recipe with ingredients and a mixing bowl'),
  ('play-robots', 'Robots at the School', 'Drive a robot to the flag, then write its code.', 'A robot course with orange cones and a red flag'),
  ('play-clock', 'Homeroom at the School', 'Learn to read a clock.', 'A chalkboard with a clock and the words Telling time'),
  ('play-waste', 'Waste and Recycling Center', 'Sort recycling and see what it turns into.', 'Bins for plastic, cans and paper, with recycling to sort'),
@@ -107,10 +116,13 @@ page('/games/my-town/', 'My Town: free learning game for kindergarten to 3rd gra
 <section class="wrap" id="do"><h2>What kids do</h2><div class="grid shots">{''.join(f'<figure class="card">{pic(p, a)}<figcaption><h3>{t}</h3><p>{w}</p></figcaption></figure>' for p, t, w, a in shots)}</div></section>
 <section class="tint" id="places"><div class="wrap"><h2>Places to visit</h2><ul class="grid places">{''.join(f'<li class="card"><img src="/img/b-{i}.webp" alt="" loading="lazy"><h3>{t}</h3><p>{w}</p></li>' for i, t, w in places)}</ul></div></section>
 <section class="wrap" id="learn"><h2>What kids learn</h2><ul class="subjects">{''.join(f'<li><img src="/img/a-{slug(a["h"])}.webp" alt="" loading="lazy">{e(a["h"])}</li>' for a in F['areas'])}</ul>
+<fieldset class="flags"><legend>Which standards do you want to see?</legend><div>
+<label><input type="radio" name="standards" value="us" checked><span><img src="/img/flag-us.svg" width="76" height="40" alt="">National</span></label>
+<label><input type="radio" name="standards" value="co"><span><img src="/img/flag-co.svg" width="60" height="40" alt="">Colorado</span></label></div></fieldset>
 <p class="above">Tap a grade to see what kids do and the standard it goes with.</p>
 <details><summary>All grades</summary><ul class="grid learn">{areas}</ul></details>
 {''.join(f'<details><summary>{n}</summary><ul class="grid learn">{grade(g)}</ul></details>' for n, g in zip(names, F['grades']))}
-<p class="small">{e(F['note'])}</p></section>
+<p class="small us">{e(F['noteUS'])}</p><p class="small co">{e(F['note'])}</p></section>
 <section class="tint" id="homeschool"><div class="wrap"><h2>For homeschool and the classroom</h2><div class="grid safe">
 <div class="card"><h3>Homeschool</h3><ul><li>Pick a subject, such as math, spelling, science or coding, and visit the building that goes with it.</li><li>Use the grade lists above to see which standards kids practice.</li><li>Brothers and sisters can each have their own game on one device, up to 4 children.</li></ul></div>
 <div class="card"><h3>Classroom</h3><ul><li>There are no accounts to make and nothing to download.</li><li>Kids can play on their own while you work with a small group.</li><li>Each game stays saved on the device it was played on.</li></ul></div>
@@ -178,11 +190,11 @@ page('/404.html', 'Page not found | Snug Harbor Games', 'This page is not here.'
 ''', index=False)
 
 # ---- Old addresses go to the new places
-for old, new in (('/grown-ups/', '/games/my-town/#learn'), ('/about/', '/#about')):
+for old, new in (('/grown-ups/', '/games/my-town/#learn'),):
     os.makedirs(ROOT + old, exist_ok=True)
     open(ROOT + old + 'index.html', 'w').write(f'<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>Snug Harbor Games</title><meta http-equiv="refresh" content="0; url={new}"><link rel="canonical" href="{BASE}{new.split("#")[0]}"><p><a href="{new}">This page moved.</a></p></html>\n')
 
-urls = ['/', '/my-town/', '/games/my-town/', '/privacy/'] + (['/contact/'] if CONTACT else [])
+urls = ['/', '/my-town/', '/games/my-town/', '/about/', '/privacy/'] + (['/contact/'] if CONTACT else [])
 open(ROOT + '/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{BASE}{u}</loc></url>\n' for u in urls) + '</urlset>\n')
 open(ROOT + '/robots.txt', 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
 open(ROOT + '/.nojekyll', 'w').close()
