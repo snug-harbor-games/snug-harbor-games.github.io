@@ -63,10 +63,10 @@ pic = lambda n, alt, w=900, h=578, lazy=True: f'<img src="/img/{n}.webp" width="
 PROMISES = ['No AI while kids play', 'Never sends kids to other websites', 'Never shows ads', 'No chat or other players', 'No sign-up', 'Free, with nothing to buy']
 
 # ---- Home
-page('/', 'Snug Harbor Games | Free learning games for kids', 'Snug Harbor Games makes free learning games for kids. Play on a computer, iPad or phone. No ads and no sign-up.', f'''
+page('/', 'Snug Harbor Games | Free learning games for kids', 'Free online games for kids from Snug Harbor Games, for homeschool, home and the classroom. They practice math, reading, science and more. No ads or sign-up.', f'''
 <section class="hero"><div class="wrap two">
   <img class="logo" src="/img/logo.webp" width="480" height="481" alt="Snug Harbor: a black dog on the dock of a small harbor house">
-  <div><h1>Snug Harbor Games</h1><p class="big">We make free learning games for kids.</p><p>Designed by educators for home, school and after school.</p></div>
+  <div><h1>Snug Harbor Games</h1><p class="big">We make free learning games for kids.</p><p>Designed by educators for home, homeschool, the classroom and after school.</p></div>
 </div></section>
 <section class="wrap" id="games"><h2>Our games</h2>
 <article class="card game"><a href="/games/my-town/" tabindex="-1" aria-hidden="true">{pic('my-town-title', '', 1200, 750, False)}</a>
@@ -101,9 +101,9 @@ shots = [('play-vet', 'Vet Clinic', 'Feed, weigh, brush and bathe cats and dogs.
 places = [('vet-clinic', 'Vet Clinic', 'Care for cats and dogs.'), ('hospital', 'Hospital', 'Help with checkups, scans and surgery.'), ('school', 'School', 'Try science, engineering, coding, music and art.'),
  ('restaurant', 'Restaurant', 'Cook as the chef or order a meal.'), ('community-cafe', 'Community Cafe', 'Bake, and pack food for families.'), ('waste', 'Waste and Recycling Center', 'Recycle, make compost and see where trash goes.'),
  ('police', 'Police Station', 'Use clues to find lost things.'), ('hair-salon', 'Hair Salon', 'Pick a new hairstyle.'), ('department-store', 'Department Store', 'Spend play money on clothes, games and more.'), ('play-center', 'Arcade', 'Play math, spelling and driving games.'), ('rec-center', 'Rec Center', 'Play soccer, basketball, tennis and more.')]
-page('/games/my-town/', 'My Town: a free learning game for kids | Snug Harbor Games', 'See inside My Town from Snug Harbor Games: a free game where kids ages 5 to 10 explore a town, try real jobs and practice math, reading and science.', f'''
+page('/games/my-town/', 'My Town: free learning game for kindergarten to 3rd grade | Snug Harbor Games', 'My Town is a free online game from Snug Harbor Games for ages 5 to 10. Kids try real jobs and practice math, reading and science at home, homeschool or school.', f'''
 <section class="hero"><div class="wrap center"><h1>My Town</h1><p class="big">Learn, play and help out around town.</p><p class="ages">Ages 5 to 10</p><p class="btns">{btn('/my-town/', 'Play', 'green large', PLAY)}</p><p class="small">Play on a computer, iPad or phone. There is nothing to download.</p></div></section>
-<section class="wrap slim">{yes(PROMISES)}<p class="jump"><a href="#do">What kids do</a><a href="#places">Places to visit</a><a href="#learn">What kids learn</a><a href="#how">How it works</a></p></section>
+<section class="wrap slim">{yes(PROMISES)}<p class="jump"><a href="#do">What kids do</a><a href="#places">Places to visit</a><a href="#learn">What kids learn</a><a href="#homeschool">Homeschool and classroom</a><a href="#how">How it works</a></p></section>
 <section class="wrap" id="do"><h2>What kids do</h2><div class="grid shots">{''.join(f'<figure class="card">{pic(p, a)}<figcaption><h3>{t}</h3><p>{w}</p></figcaption></figure>' for p, t, w, a in shots)}</div></section>
 <section class="tint" id="places"><div class="wrap"><h2>Places to visit</h2><ul class="grid places">{''.join(f'<li class="card"><img src="/img/b-{i}.webp" alt="" loading="lazy"><h3>{t}</h3><p>{w}</p></li>' for i, t, w in places)}</ul></div></section>
 <section class="wrap" id="learn"><h2>What kids learn</h2><ul class="subjects">{''.join(f'<li><img src="/img/a-{slug(a["h"])}.webp" alt="" loading="lazy">{e(a["h"])}</li>' for a in F['areas'])}</ul>
@@ -111,7 +111,11 @@ page('/games/my-town/', 'My Town: a free learning game for kids | Snug Harbor Ga
 <details><summary>All grades</summary><ul class="grid learn">{areas}</ul></details>
 {''.join(f'<details><summary>{n}</summary><ul class="grid learn">{grade(g)}</ul></details>' for n, g in zip(names, F['grades']))}
 <p class="small">{e(F['note'])}</p></section>
-<section class="tint" id="how"><div class="wrap"><h2>How it works</h2><div class="grid safe">
+<section class="tint" id="homeschool"><div class="wrap"><h2>For homeschool and the classroom</h2><div class="grid safe">
+<div class="card"><h3>Homeschool</h3><ul><li>Pick a subject, such as math, spelling, science or coding, and visit the building that goes with it.</li><li>Use the grade lists above to see which standards kids practice.</li><li>Brothers and sisters can each have their own game on one device, up to 4 children.</li></ul></div>
+<div class="card"><h3>Classroom</h3><ul><li>There are no accounts to make and nothing to download.</li><li>Kids can play on their own while you work with a small group.</li><li>Each game stays saved on the device it was played on.</li></ul></div>
+</div><p class="above">My Town is extra practice. It does not replace a full curriculum.</p></div></section>
+<section class="wrap" id="how"><h2>How it works</h2><div class="grid safe">
 <div class="card"><h3>Kids choose where to go</h3><p>Every building has something different to do, and kids can visit them in any order.</p></div>
 <div class="card"><h3>One step at a time</h3><p>Each job is split into small steps. If a child gets stuck, a hand animation often shows what to do.</p></div>
 <div class="card"><h3>Help with reading</h3><p>Tap the yellow speaker beside the words to hear them read aloud.</p></div>
@@ -119,7 +123,7 @@ page('/games/my-town/', 'My Town: a free learning game for kids | Snug Harbor Ga
 {note('What kids will see', 'Easy to stop')}
 <div class="card"><h3>Talk about it after</h3><ul><li>What job did you try in the game today?</li><li>Who did it help?</li><li>What was the first step? What came next?</li></ul></div>
 <div class="card"><h3>Safety and privacy</h3><p>See how we keep kids safe and where the game is saved.</p><p class="btns">{btn('/privacy/', 'Safety and privacy', 'yellow')}</p></div>
-</div></div></section>
+</div></section>
 ''', share='share-my-town.jpg', extra=ld({'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'My Town', 'url': BASE + '/my-town/', 'image': BASE + '/share-my-town.jpg', 'description': 'A free learning game where kids explore a town, try real jobs and help people.', 'gamePlatform': 'Web browser', 'applicationCategory': 'Game', 'operatingSystem': 'Any', 'audience': {'@type': 'PeopleAudience', 'suggestedMinAge': 5, 'suggestedMaxAge': 10}, 'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'}, 'publisher': {'@type': 'Organization', 'name': 'Snug Harbor Games'}}))
 
 # ---- Privacy
