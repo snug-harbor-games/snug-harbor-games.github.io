@@ -4,7 +4,7 @@ tools/facts.json holds the For grown-ups words copied from My Town. When that pa
 import json, os, html
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://snug-harbor-games.github.io'   # change here if the site gets its own address
-CONTACT = ''                                   # the Web3Forms access key (made to be public). It sends the contact form to Snug Harbor's Gmail; never put the email address on the site
+CONTACT = 'bd47830c-03bd-4e17-aedd-676e8aa7f1d0'                                   # the Web3Forms access key (made to be public). It sends the contact form to Snug Harbor's Gmail; never put the email address on the site
 UPDATED = 'December 29, 2026'
 F = json.load(open(os.path.join(ROOT, 'tools/facts.json')))
 e = html.escape
@@ -123,7 +123,7 @@ page('/games/my-town/', 'My Town: a free learning game for kids | Snug Harbor Ga
 ''', share='share-my-town.jpg', extra=ld({'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'My Town', 'url': BASE + '/my-town/', 'image': BASE + '/share-my-town.jpg', 'description': 'A free learning game where kids explore a town, try real jobs and help people.', 'gamePlatform': 'Web browser', 'applicationCategory': 'Game', 'operatingSystem': 'Any', 'audience': {'@type': 'PeopleAudience', 'suggestedMinAge': 5, 'suggestedMaxAge': 10}, 'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'}, 'publisher': {'@type': 'Organization', 'name': 'Snug Harbor Games'}}))
 
 # ---- Privacy
-WRITE = '''<h2>If you write to us</h2><p>The contact form sends us your message, whether you are a parent, educator or other, and your email address if you give it. We use them only to read your message and answer you. A company called <a href="https://web3forms.com/privacy">Web3Forms</a> delivers the message to our Gmail inbox. Please do not send a child's name, photo or other details.</p>''' if CONTACT else ''
+WRITE = '''<h2>If you write to us</h2><p>The contact form sends us your message, whether you are a parent, educator or other, and your email address if you give it. We use them only to read your message and answer you. A company called <a href="https://web3forms.com/">Web3Forms</a> delivers the message to our Gmail inbox. Please do not send a child's name, photo or other details.</p>''' if CONTACT else ''
 page('/privacy/', 'Safety and privacy | Snug Harbor Games', 'How Snug Harbor Games keeps kids safe: no AI while they play, no ads, no links to other websites, no accounts and no tracking.', f'''
 <section class="hero"><div class="wrap center"><h1>Safety and privacy</h1><p class="big">Kids play on their own, and we do not collect information about them.</p></div></section>
 <section class="wrap slim">{yes(PROMISES)}<div class="grid safe">{note('No AI while they play', 'No strangers', 'No ads and nothing to buy', "Your child's privacy")}</div></section>
