@@ -20,7 +20,6 @@ nav a:hover { background: #f3edf8; } nav a[aria-current] { background: #ffc94d; 
 
 .hero { background: linear-gradient(#8fcbf5, #cfeaff); padding: 44px 0; } .hero .small { margin: 16px 0 0; }
 .two { display: grid; grid-template-columns: minmax(0, 380px) 1fr; gap: 48px; align-items: center; } .logo { width: 100%; }
-.shot { margin-top: 32px; } .shot img { border-radius: 18px; box-shadow: 0 10px 30px rgba(74, 59, 92, .25); }
 
 .btns { display: flex; flex-wrap: wrap; gap: 14px; margin: 22px 0 6px; } .center .btns { justify-content: center; }
 .btn { --c: #5fae7a; --e: #468a5e; display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 24px; border-radius: 10px; font-weight: bold; font-size: 18px; text-decoration: none; color: #fff;

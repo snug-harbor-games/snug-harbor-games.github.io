@@ -59,13 +59,13 @@ btn = lambda href, words, c='green', icon='': f'<a class="btn {c}" href="{href}"
 pic = lambda n, alt, w=900, h=578, lazy=True: f'<img src="/img/{n}.webp" width="{w}" height="{h}" alt="{e(alt)}"{" loading=lazy" if lazy else ""}>'
 
 # ---- Home
-page('/', 'Snug Harbor Games | Free learning games for kids', 'Snug Harbor Games makes free learning games for kids ages 5 to 10. Play on a computer, iPad or phone. No ads and no sign-up.', f'''
+page('/', 'Snug Harbor Games | Free learning games for kids', 'Snug Harbor Games makes free learning games for kids. Play on a computer, iPad or phone. No ads and no sign-up.', f'''
 <section class="hero"><div class="wrap two">
   <img class="logo" src="/img/logo.webp" width="480" height="481" alt="Snug Harbor: a black dog on the dock of a small harbor house">
-  <div><h1>Snug Harbor Games</h1><p class="big">We make free learning games for kids ages 5 to 10.</p>{btn('/my-town/', 'Play My Town', 'green large', PLAY)}<p class="small">Play on a computer, iPad or phone</p></div>
+  <div><h1>Snug Harbor Games</h1><p class="big">We make free learning games for kids.</p>{btn('/my-town/', 'Play My Town', 'green large', PLAY)}<p class="small">Play on a computer, iPad or phone</p></div>
 </div></section>
 <section class="wrap"><h2>Our games</h2>
-<article class="card game"><a href="/my-town/" tabindex="-1" aria-hidden="true">{pic('town-map', '', 1200, 750, False)}</a>
+<article class="card game"><a href="/my-town/" tabindex="-1" aria-hidden="true">{pic('my-town-title', '', 1200, 750, False)}</a>
   <div><h3>My Town</h3><p>Explore a town, try real jobs and help people. Care for pets, bake a cake, drive a robot, paint a picture and more.</p>
   {yes(['Ages 5 to 10', 'Free', 'No ads', 'No sign-up'])}
   <p class="btns">{btn('/my-town/', 'Play', 'green', PLAY)}{btn('/games/my-town/', 'See inside', 'blue')}</p></div></article>
@@ -86,8 +86,7 @@ places = [('vet-clinic', 'Vet Clinic', 'Care for cats and dogs.'), ('hospital', 
  ('restaurant', 'Restaurant', 'Cook as the chef or order a meal.'), ('community-cafe', 'Community Cafe', 'Bake, and pack food for families.'), ('waste', 'Waste and Recycling Center', 'Recycle, make compost and see where trash goes.'),
  ('hair-salon', 'Hair Salon', 'Pick a new hairstyle.'), ('department-store', 'Department Store', 'Spend play money on clothes, games and more.'), ('play-center', 'Arcade', 'Play math, spelling and driving games.'), ('rec-center', 'Rec Center', 'Play soccer, basketball, tennis and more.')]
 page('/games/my-town/', 'My Town: a free learning game for kids | Snug Harbor Games', 'See inside My Town from Snug Harbor Games: a free game where kids ages 5 to 10 explore a town, try real jobs and practice math, reading and science.', f'''
-<section class="hero"><div class="wrap center"><h1>My Town</h1><p class="big">Learn, play and help out around town.</p><p class="btns">{btn('/my-town/', 'Play', 'green large', PLAY)}</p><p class="small">Ages 5 to 10. Free, with no ads.</p>
-<div class="shot">{pic('town-map', 'The town map: buildings to visit around a ring road, with cars, a fountain and the toolbar', 1200, 750, False)}</div></div></section>
+<section class="hero"><div class="wrap center"><h1>My Town</h1><p class="big">Learn, play and help out around town.</p><p class="btns">{btn('/my-town/', 'Play', 'green large', PLAY)}</p><p class="small">Ages 5 to 10. Free, with no ads.</p></div></section>
 <section class="wrap"><h2>What kids do</h2><div class="grid shots">{''.join(f'<figure class="card">{pic(p, a)}<figcaption><h3>{t}</h3><p>{w}</p></figcaption></figure>' for p, t, w, a in shots)}</div></section>
 <section class="tint"><div class="wrap"><h2>Places to visit</h2><ul class="grid places">{''.join(f'<li class="card"><img src="/img/b-{i}.webp" alt="" loading="lazy"><h3>{t}</h3><p>{w}</p></li>' for i, t, w in places)}</ul></div></section>
 <section class="wrap"><h2>What kids learn</h2><ul class="subjects">{''.join(f'<li><img src="/img/a-{slug(a["h"])}.webp" alt="" loading="lazy">{e(a["h"])}</li>' for a in F['areas'])}</ul><p class="btns">{btn('/grown-ups/#learn', 'See it by grade', 'yellow')}</p></section>
