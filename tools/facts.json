@@ -1,0 +1,610 @@
+{
+ "areas": [
+  {
+   "h": "Math",
+   "li": [
+    "Add and subtract, starting with small numbers",
+    "Find the missing number in a problem",
+    "Practice times tables when ready",
+    "Learn what a clock’s short and long hands show, set them, and work out what time it will be later",
+    "Find what comes next in a pattern",
+    "Cut a whole into equal parts, such as halves and fourths",
+    "Find a wrong answer and fix it",
+    "Get harder or easier problems to fit how they are doing"
+   ]
+  },
+  {
+   "h": "Reading and spelling",
+   "li": [
+    "See a picture, hear the word and spell it, one letter at a time",
+    "Match sounds to letters",
+    "Move from 3-letter words to longer ones",
+    "Choose the word that fits a sentence"
+   ]
+  },
+  {
+   "h": "Science",
+   "li": [
+    "Test materials to find the best one for an umbrella, a window or a pillow",
+    "Learn words like waterproof, transparent, flexible and reflective",
+    "See what happens when a test does not work, then try again"
+   ]
+  },
+  {
+   "h": "Engineering",
+   "li": [
+    "Ask, plan, create and test to solve a problem",
+    "Learn how trash can pollute water and build a way to stop it",
+    "Put the steps of a plan in the right order",
+    "Compare what changed before and after"
+   ]
+  },
+  {
+   "h": "Coding",
+   "li": [
+    "Guide a robot through a course with arrows",
+    "Plan a path and write the code for it",
+    "Run the code to see if it works",
+    "Find the mistake in code and fix it"
+   ]
+  },
+  {
+   "h": "Caring for Earth",
+   "li": [
+    "Sort recycling and keep it out of the trash",
+    "Learn what things are made of, such as paper, metal and plastic",
+    "See how recycling is made into new things",
+    "Turn food scraps and leaves into soil that helps plants grow",
+    "Find out where trash goes"
+   ]
+  },
+  {
+   "h": "Health and the body",
+   "li": [
+    "Learn what happens at a checkup",
+    "Check a heartbeat, temperature and ears",
+    "Learn what X-rays, CT scans and MRIs show",
+    "Learn why doctors scrub their hands for 20 seconds",
+    "See how a surgeon helps a patient, with no blood"
+   ]
+  },
+  {
+   "h": "Food and health",
+   "li": [
+    "Follow a recipe: measure, mix and bake",
+    "Choose from different meals, fruits, vegetables and treats",
+    "See how eating well and being active work together"
+   ]
+  },
+  {
+   "h": "Caring for animals",
+   "li": [
+    "Give cats and dogs food, water and playtime",
+    "Weigh a pet and measure its food",
+    "Brush fur, bathe dogs and trim cats’ nails"
+   ]
+  },
+  {
+   "h": "Careers and community",
+   "li": [
+    "Try jobs like vet, baker, surgeon and engineer",
+    "Learn the tools and steps each job uses",
+    "See how each worker helps other people",
+    "Pack food for families who need it"
+   ]
+  },
+  {
+   "h": "Money",
+   "li": [
+    "Earn play money by working",
+    "Compare prices and choose what to buy",
+    "Save for something that costs more",
+    "Track money earned, spent and left"
+   ]
+  },
+  {
+   "h": "Music",
+   "li": [
+    "Listen to notes and play them back",
+    "Match written notes to a piano, guitar or drums",
+    "Play a song with a steady beat",
+    "Move on to harder songs with practice"
+   ]
+  },
+  {
+   "h": "Art",
+   "li": [
+    "Mix colors to make new ones",
+    "Choose colors and paint a picture their own way",
+    "Care for a paintbrush",
+    "Frame and display finished art"
+   ]
+  },
+  {
+   "h": "Thinking ahead",
+   "li": [
+    "Think a few moves ahead in board games",
+    "Take turns and follow the rules of a game",
+    "Solve jigsaw puzzles",
+    "Use balance to keep a block tower standing"
+   ]
+  }
+ ],
+ "grades": [
+  [
+   {
+    "h": "Math",
+    "p": [
+     "Solve problems like 2 + 3 in a space game, with squares to count.",
+     "<b>Algebra and Functions, K.OA.A</b><br>Add and subtract small numbers.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Reading and spelling",
+    "p": [
+     "Spell short words like bug and web by picking up letters in a garden maze.",
+     "<b>Writing and Composition&nbsp;4</b><br>Spell simple words by listening to their sounds.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Science",
+    "p": [
+     "Flick a basketball gently, then harder, and see how far it goes.",
+     "<b>Physical Science&nbsp;1</b><br>Compare how strong and weak pushes change the way things move.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ]
+   },
+   {
+    "h": "Caring for Earth",
+    "p": [
+     "Sort recycling, make compost and help keep the water clean.",
+     "<b>Earth and Space Science&nbsp;2</b><br>Share ways to help the land, water and air.",
+     "<b>Essential Skill:</b> Civic Engagement"
+    ]
+   },
+   {
+    "h": "Caring for animals",
+    "p": [
+     "Feed and care for cats and dogs.",
+     "<b>Life Science&nbsp;1</b><br>Learn that animals need food to live and grow.",
+     "<b>Essential Skill:</b> Social Awareness"
+    ]
+   },
+   {
+    "h": "Coding",
+    "p": [
+     "Guide a robot through a course, one step at a time.",
+     "<b>Computer Science: Computational Thinking&nbsp;1</b><br>Follow step-by-step instructions to finish a task.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Food and health",
+    "p": [
+     "Try different foods and see how they affect a health rating.",
+     "<b>Health: Physical and Personal Wellness&nbsp;1</b><br>Learn why it helps to eat many kinds of food.",
+     "<b>Essential Skill:</b> Self-Management"
+    ]
+   },
+   {
+    "h": "Health and the body",
+    "p": [
+     "Wash hands with soap, as a surgeon does before an operation.",
+     "<b>Health: Physical and Personal Wellness&nbsp;2</b><br>Learn how washing hands keeps people healthy.",
+     "<b>Essential Skill:</b> Self-Management"
+    ]
+   },
+   {
+    "h": "Careers and community",
+    "p": [
+     "Pack food for families who need it.",
+     "<b>Civics&nbsp;1</b><br>See how people take part in their community, such as by volunteering.",
+     "<b>Essential Skill:</b> Civic Engagement"
+    ]
+   },
+   {
+    "h": "Money",
+    "p": [
+     "Decide what to buy with the money you earned.",
+     "<b>Personal Financial Literacy&nbsp;1</b><br>Describe choices people make with money they earn.",
+     "<b>Essential Skill:</b> Self-Advocacy and Initiative"
+    ]
+   },
+   {
+    "h": "Music",
+    "p": [
+     "Play a short song on the piano, guitar or drums.",
+     "<b>Music: Expression of Music&nbsp;2</b><br>Perform simple songs with the right notes and rhythm.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Art",
+    "p": [
+     "Mix paints, use a brush and clean it after.",
+     "<b>Visual Arts: Invent and Discover to Create&nbsp;1</b><br>Explore art tools and materials and use them with care.",
+     "<b>Essential Skill:</b> Creativity and Innovation"
+    ]
+   }
+  ],
+  [
+   {
+    "h": "Math",
+    "p": [
+     "Add and subtract to break the right rock in a space game.",
+     "<b>Algebra and Functions, 1.OA.C</b><br>Add and subtract within 20.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Math",
+    "p": [
+     "Hop a rabbit to the clock that says a time like 3:00 or 3:30.",
+     "<b>Data, Statistics, and Probability, 1.MD.B</b><br>Tell time in hours and half-hours.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Math",
+    "p": [
+     "Cut a pizza into 2 or 4 equal parts.",
+     "<b>Geometry, 1.G.A</b><br>Divide shapes into halves and fourths.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ]
+   },
+   {
+    "h": "Reading and spelling",
+    "p": [
+     "Listen to a word like frog and find the missing letters.",
+     "<b>Writing and Composition&nbsp;4</b><br>Spell words with common patterns, and use sounds to spell new ones.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Science",
+    "p": [
+     "Shine a flashlight at different window materials.",
+     "<b>Physical Science&nbsp;1</b><br>Test what happens when different materials are in the path of light.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ]
+   },
+   {
+    "h": "Engineering",
+    "p": [
+     "Keep a landfill from polluting water in four steps: ask, plan, create and test.",
+     "<b>Computer Science: Computational Thinking&nbsp;2</b><br>Break a big problem into smaller parts.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ]
+   },
+   {
+    "h": "Coding",
+    "p": [
+     "Write code for a robot, then find the wrong step and fix it.",
+     "<b>Computer Science: Computational Thinking&nbsp;1</b><br>Create a set of steps, then find and fix errors in it.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Health and the body",
+    "p": [
+     "Help a doctor check a patient's heart, temperature and ears.",
+     "<b>Health: Social and Emotional Wellness&nbsp;2</b><br>Know trusted adults who help people stay healthy, such as doctors.",
+     "<b>Essential Skill:</b> Social Awareness"
+    ]
+   },
+   {
+    "h": "Food and health",
+    "p": [
+     "Choose fruits and vegetables to raise a health rating.",
+     "<b>Health: Physical and Personal Wellness&nbsp;1</b><br>Name healthy foods from different food groups.",
+     "<b>Essential Skill:</b> Self-Management"
+    ]
+   },
+   {
+    "h": "Careers and community",
+    "p": [
+     "Try many jobs and get paid for each one.",
+     "<b>Economics&nbsp;1</b><br>Understand that people work in different jobs to earn money.",
+     "<b>Essential Skill:</b> Career Awareness"
+    ]
+   },
+   {
+    "h": "Money",
+    "p": [
+     "Earn money, then spend it or save it for later.",
+     "<b>Personal Financial Literacy&nbsp;1</b><br>Plan how to spend, share and save money.",
+     "<b>Essential Skill:</b> Self-Advocacy and Initiative"
+    ]
+   },
+   {
+    "h": "Music",
+    "p": [
+     "Listen to a pattern of notes and copy it.",
+     "<b>Music: Theory of Music&nbsp;1</b><br>Identify and play simple melody and rhythm patterns.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Art",
+    "p": [
+     "Make a painting in order: mix colors, paint, clean the brush and add a frame.",
+     "<b>Visual Arts: Invent and Discover to Create&nbsp;1</b><br>Describe the steps used to make art.",
+     "<b>Essential Skill:</b> Creativity and Innovation"
+    ]
+   }
+  ],
+  [
+   {
+    "h": "Math",
+    "p": [
+     "Solve problems like 14 − 6 while flying a spaceship.",
+     "<b>Algebra and Functions, 2.OA.B</b><br>Add and subtract within 20.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Math",
+    "p": [
+     "Find the clock that says a time like 4:15 or 7:40.",
+     "<b>Data, Statistics, and Probability, 2.MD.C</b><br>Tell time to the nearest five minutes.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Math",
+    "p": [
+     "Check a student's math, find the wrong answer and fix it.",
+     "<b>Number and Quantity, 2.NBT.B</b><br>Add and subtract within 100.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ]
+   },
+   {
+    "h": "Reading and spelling",
+    "p": [
+     "Hear a word like plant or cloud, then spell it with no letters showing.",
+     "<b>Writing and Composition&nbsp;4</b><br>Use spelling patterns to write words.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Reading and spelling",
+    "p": [
+     "Choose the word that fits a sentence, such as walk or walked.",
+     "<b>Writing and Composition&nbsp;4</b><br>Use correct grammar in sentences.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ]
+   },
+   {
+    "h": "Science",
+    "p": [
+     "Test three materials to find the best one for an umbrella, a pillow and more.",
+     "<b>Physical Science&nbsp;1</b><br>Test materials to find which has the best properties for a job.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ]
+   },
+   {
+    "h": "Coding",
+    "p": [
+     "Plan a robot's whole path, then run the code.",
+     "<b>Computer Science: Computer Programming&nbsp;1</b><br>Create programs with steps in order to solve a problem.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ]
+   },
+   {
+    "h": "Careers and community",
+    "p": [
+     "Recycle, keep trash from polluting water and pack food for families.",
+     "<b>Civics&nbsp;1</b><br>Look at how ideas and actions can improve a community.",
+     "<b>Essential Skill:</b> Civic Engagement"
+    ]
+   },
+   {
+    "h": "Money",
+    "p": [
+     "Compare prices and choose what is worth buying.",
+     "<b>Personal Financial Literacy&nbsp;1</b><br>Think about costs and benefits before spending.",
+     "<b>Essential Skill:</b> Self-Advocacy and Initiative"
+    ]
+   },
+   {
+    "h": "Food and health",
+    "p": [
+     "Choose meals and snacks that raise a health rating.",
+     "<b>Health: Physical and Personal Wellness&nbsp;1</b><br>Identify eating habits that help you stay healthy.",
+     "<b>Essential Skill:</b> Self-Management"
+    ]
+   },
+   {
+    "h": "Music",
+    "p": [
+     "Listen to longer patterns of notes, then play them in a song.",
+     "<b>Music: Expression of Music&nbsp;1</b><br>Perform music with rhythm and melody patterns you learned.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Art",
+    "p": [
+     "Choose a picture, mix your colors and frame the finished painting.",
+     "<b>Visual Arts: Invent and Discover to Create&nbsp;1</b><br>Plan and create finished works of art.",
+     "<b>Essential Skill:</b> Creativity and Innovation"
+    ]
+   }
+  ],
+  [
+   {
+    "h": "Math",
+    "p": [
+     "Practice times tables in a space game.",
+     "<b>Algebra and Functions, 3.OA.C</b><br>Multiply within 100.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Math",
+    "p": [
+     "Work out what time it is 20 minutes after 2:30, then find that clock.",
+     "<b>Data, Statistics, and Probability, 3.MD.A</b><br>Work out lengths of time in minutes.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ]
+   },
+   {
+    "h": "Math",
+    "p": [
+     "Cut a pizza into 6 equal parts and name each part.",
+     "<b>Geometry, 3.G.A</b><br>Divide shapes into equal parts and name each part as a fraction.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ]
+   },
+   {
+    "h": "Reading and spelling",
+    "p": [
+     "Spell longer words like garden and rainbow from memory.",
+     "<b>Writing and Composition&nbsp;4</b><br>Use spelling patterns and word parts to spell words.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Science",
+    "p": [
+     "Watch a table tennis ball to predict where it will go, then hit it back.",
+     "<b>Physical Science&nbsp;1</b><br>Use patterns of motion to predict where something will move.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ]
+   },
+   {
+    "h": "Engineering",
+    "p": [
+     "Find out why plants near a landfill are dying and test a way to help.",
+     "<b>Life Science&nbsp;5</b><br>Judge a solution to a problem caused by a change in the environment.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ]
+   },
+   {
+    "h": "Coding",
+    "p": [
+     "Fix code that has a wrong step and look for a better path.",
+     "<b>Computer Science: Computational Thinking&nbsp;1</b><br>Improve the steps used to finish a task.",
+     "<b>Essential Skill:</b> Adaptability and Flexibility"
+    ]
+   },
+   {
+    "h": "Health and the body",
+    "p": [
+     "Look at X-rays and scans to see inside the body.",
+     "<b>Physical Education: Physical and Personal Wellness&nbsp;2</b><br>Understand that the body has bones, organs and other parts.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ]
+   },
+   {
+    "h": "Food and health",
+    "p": [
+     "Balance meals, fruits, vegetables and treats.",
+     "<b>Health: Physical and Personal Wellness&nbsp;1</b><br>Make good food choices and eat treats in moderation.",
+     "<b>Essential Skill:</b> Self-Management"
+    ]
+   },
+   {
+    "h": "Careers and community",
+    "p": [
+     "Work as a chef who makes food, then be a customer who buys things at a store.",
+     "<b>Economics&nbsp;1</b><br>Explain how the people who make things and the people who buy them need each other.",
+     "<b>Essential Skill:</b> Career Awareness"
+    ]
+   },
+   {
+    "h": "Money",
+    "p": [
+     "Save up from a few jobs to buy something bigger.",
+     "<b>Personal Financial Literacy&nbsp;1</b><br>Make a plan to reach a money goal.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Music",
+    "p": [
+     "Play harder songs and keep them on the beat.",
+     "<b>Music: Expression of Music&nbsp;1</b><br>Perform music with rhythm and melody patterns you learned.",
+     "<b>Essential Skill:</b> Perseverance and Resilience"
+    ]
+   },
+   {
+    "h": "Art",
+    "p": [
+     "Decide when your painting is finished.",
+     "<b>Visual Arts: Invent and Discover to Create&nbsp;1</b><br>Plan and make art, and decide when it is done.",
+     "<b>Essential Skill:</b> Creativity and Innovation"
+    ]
+   }
+  ]
+ ],
+ "safe": [
+  [
+   "Your child's privacy",
+   [
+    "The game never asks for a name, age, gender, email or photo. There is nowhere to type.",
+    "It never uses the camera, microphone or location.",
+    "The game saves on your own device. We never see it. Clearing the browser's data erases it.",
+    "We do not track players. GitHub, the company that hosts this website, logs visitors' internet (IP) addresses for security."
+   ]
+  ],
+  [
+   "No strangers",
+   [
+    "Kids play on their own. They can't meet, message or see anyone online.",
+    "When a game has another player, it is the computer.",
+    "There are no links to other websites or videos."
+   ]
+  ],
+  [
+   "What kids will see",
+   [
+    "Kids help people, care for pets, cook, build, make art and play sports.",
+    "When kids play as a doctor or vet, the care is gentle and there is no blood.",
+    "There is no fighting between people. One arcade game has cartoon spaceships that shoot."
+   ]
+  ],
+  [
+   "No ads and nothing to buy",
+   [
+    "Everything is free. The game never asks for a credit card.",
+    "Kids earn play money by doing jobs and choose how to spend it."
+   ]
+  ],
+  [
+   "Easy to stop",
+   [
+    "There are no daily rewards, streaks or notifications calling kids back.",
+    "The game saves as kids play, so they can come back another day.",
+    "There is no built-in timer. You decide when play time is over."
+   ]
+  ],
+  [
+   "No AI while they play",
+   [
+    "There is no chatbot, and nothing is made up by AI during the game.",
+    "The words, jobs and choices are already set, so you can try everything first.",
+    "The read aloud voice comes from your browser. Some browsers use their own online voice service to read the game's words."
+   ]
+  ]
+ ],
+ "note": "The blue names are from the Colorado Academic Standards, put into plain words. The number is the grade level expectation. Essential Skills are from the Colorado Essential Skills. My Town gives kids practice with these ideas. It does not teach a whole standard, and the state has not reviewed it.",
+ "styles": [
+  "--c:#4c6fc4;--z:78%",
+  "--c:#b0573c;--z:70%",
+  "--c:#2f8ca3;--z:74%",
+  "--c:#d3832f",
+  "--c:#6b7a8c;--z:68%",
+  "--z:100%;border:none",
+  "--c:#2f9e63;--z:78%",
+  "--c:#d6343a",
+  "--c:#5fae7a;--z:100%",
+  "--c:#d3832f;--z:128%;--y:-14%",
+  "--c:#468a5e;--z:68%",
+  "--c:#9a48b0;--z:70%",
+  "--c:#e0457b;--z:74%",
+  "--c:#c85c50"
+ ]
+}
