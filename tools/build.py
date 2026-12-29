@@ -134,7 +134,7 @@ page('/games/my-town/learn/', 'What kids learn in My Town, by grade | Snug Harbo
 <fieldset class="who grades"><legend>Pick a grade</legend><div>{''.join(f'<label><input type="radio" name="grade" id="g{i}" autocomplete="off"><span>{n}</span></label>' for i, (n, _) in enumerate(picks))}</div></fieldset>
 <div class="showstd"><label class="switch"><input type="checkbox" id="std" autocomplete="off"><span>Show standards</span></label>
 <fieldset class="flags"><legend>Which standards do you want to see?</legend><div>
-<label><input type="radio" name="standards" value="us" checked autocomplete="off"><span><img src="/img/flag-us.svg" width="76" height="40" alt="">National</span></label>
+<label><input type="radio" name="standards" value="us" checked autocomplete="off"><span><img src="/img/flag-us.svg?v=2" width="60" height="40" alt="">National</span></label>
 <label><input type="radio" name="standards" value="co" autocomplete="off"><span><img src="/img/flag-co.svg" width="60" height="40" alt="">Colorado</span></label></div></fieldset></div>
 {''.join(f'<div class="pick g{i}"><h2>{n}</h2><ul class="grid learn">{li}</ul></div>' for i, (n, li) in enumerate(picks))}
 <p class="small us">{e(F['noteUS'])}</p><p class="small co">{e(F['note'])}</p></section>
