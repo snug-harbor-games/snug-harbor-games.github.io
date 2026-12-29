@@ -4,7 +4,7 @@ tools/facts.json holds the For grown-ups words copied from My Town. When that pa
 import json, os, html
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://snug-harbor-games.github.io'   # change here if the site gets its own address
-CONTACT = ''                                   # the public email address; never a personal one
+CONTACT = ''                                   # the Web3Forms access key (made to be public). It sends the contact form to Snug Harbor's Gmail; never put the email address on the site
 UPDATED = 'December 29, 2026'
 F = json.load(open(os.path.join(ROOT, 'tools/facts.json')))
 e = html.escape
@@ -13,7 +13,7 @@ CHECK = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 11 L8.5 15.5 L1
 PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 L20 12 L6 20 Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></svg>'
 # The whole site is for grown-ups. Each game has ONE page (/games/<name>/) with what kids do, what they learn and how it works;
 # a new game gets a card on Home and its own page, and the menu stays the same.
-NAV = [('/#games', 'Our games'), ('/privacy/', 'Safety and privacy'), ('/#about', 'About')] + ([('/contact/', 'Contact')] if CONTACT else [])   # no Contact page until there is an address
+NAV = [('/#games', 'Our games'), ('/privacy/', 'Safety and privacy'), ('/#about', 'About')] + ([('/contact/', 'Contact')] if CONTACT else [])   # no Contact page until there is a key
 
 def page(path, title, desc, body, share='share.jpg', extra='', index=True):
     url = BASE + path
@@ -123,7 +123,7 @@ page('/games/my-town/', 'My Town: a free learning game for kids | Snug Harbor Ga
 ''', share='share-my-town.jpg', extra=ld({'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'My Town', 'url': BASE + '/my-town/', 'image': BASE + '/share-my-town.jpg', 'description': 'A free learning game where kids explore a town, try real jobs and help people.', 'gamePlatform': 'Web browser', 'applicationCategory': 'Game', 'operatingSystem': 'Any', 'audience': {'@type': 'PeopleAudience', 'suggestedMinAge': 5, 'suggestedMaxAge': 10}, 'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'}, 'publisher': {'@type': 'Organization', 'name': 'Snug Harbor Games'}}))
 
 # ---- Privacy
-WRITE = '''<h2>If you write to us</h2><p>We see your email address and what you write. We use them only to answer you. Please do not send a child's name, photo or other details.</p>''' if CONTACT else ''
+WRITE = '''<h2>If you write to us</h2><p>The contact form sends us your message, whether you are a parent, educator or other, and your email address if you give it. We use them only to read your message and answer you. A company called <a href="https://web3forms.com/privacy">Web3Forms</a> delivers the message to our Gmail inbox. Please do not send a child's name, photo or other details.</p>''' if CONTACT else ''
 page('/privacy/', 'Safety and privacy | Snug Harbor Games', 'How Snug Harbor Games keeps kids safe: no AI while they play, no ads, no links to other websites, no accounts and no tracking.', f'''
 <section class="hero"><div class="wrap center"><h1>Safety and privacy</h1><p class="big">Kids play on their own, and we do not collect information about them.</p></div></section>
 <section class="wrap slim">{yes(PROMISES)}<div class="grid safe">{note('No AI while they play', 'No strangers', 'No ads and nothing to buy', "Your child's privacy")}</div></section>
@@ -138,12 +138,28 @@ page('/privacy/', 'Safety and privacy | Snug Harbor Games', 'How Snug Harbor Gam
 
 # ---- Contact
 if CONTACT:
-    how = (f'<p>Email us at</p><p class="big"><a href="mailto:{CONTACT}">{CONTACT}</a></p>')
-    page('/contact/', 'Contact | Snug Harbor Games', 'How to contact Snug Harbor Games with a question, an idea or a problem in one of our games.', f'''
+    page('/contact/', 'Contact | Snug Harbor Games', 'Send Snug Harbor Games a question, an idea or a problem in one of our games.', f'''
 <section class="hero"><div class="wrap center"><h1>Contact us</h1><p class="big">Questions, ideas and problems are all welcome.</p></div></section>
-<section class="wrap"><div class="card about">{pic('moon', 'A black dog asleep on a crescent moon by a lighthouse', 440, 473, False)}<div>{how}
-<h3>If something is not working</h3><p>Tell us which building or game you were in, what happened, and if you were on a computer, iPad or phone.</p>
-<p>This page is for grown-ups. Please do not send a child's name, photo or other details.</p></div></div></section>
+<section class="wrap read"><form class="card contact" id="contact" action="https://api.web3forms.com/submit" method="post">
+<input type="hidden" name="access_key" value="{CONTACT}"><input type="hidden" name="subject" value="Message from the Snug Harbor Games website"><input type="hidden" name="from_name" value="Snug Harbor Games website"><input type="checkbox" name="botcheck" class="trap" tabindex="-1" aria-hidden="true">
+<fieldset><legend>I am a</legend><div class="who">{''.join(f'<label><input type="radio" name="I am" value="{w}" required><span>{w}</span></label>' for w in ('Parent or guardian', 'Educator', 'Other'))}</div></fieldset>
+<label class="field" for="msg">Your message</label><textarea id="msg" name="message" rows="7" maxlength="4000" required aria-describedby="hint"></textarea>
+<p class="small" id="hint">If something is not working, tell us which game you were in and if you were on a computer, iPad or phone. Please do not send a child's name, photo or other details.</p>
+<label class="field" for="mail">Your email, if you want a reply</label><input id="mail" type="email" name="email" autocomplete="email" maxlength="200">
+<p class="btns"><button class="btn green" type="submit">Send</button></p><p id="said" role="status"></p>
+</form></section>
+<script>
+(function () {{
+  var f = document.getElementById('contact'), said = document.getElementById('said'), b = f.querySelector('button');
+  f.addEventListener('submit', function (ev) {{
+    ev.preventDefault(); if (b.disabled) return; b.disabled = true; said.className = ''; said.textContent = 'Sending your message.';
+    var d = Object.fromEntries(new FormData(f)); if (!d.email) delete d.email;
+    fetch(f.action, {{ method: 'POST', headers: {{ 'Content-Type': 'application/json', Accept: 'application/json' }}, body: JSON.stringify(d) }})
+      .then(function (r) {{ return r.json(); }}).then(function (r) {{ if (!r.success) throw 0; f.classList.add('sent'); f.innerHTML = '<h2 tabindex="-1">Thank you. Your message was sent.</h2><p>If you gave your email, we will write back when we can.</p>'; f.firstChild.focus(); }})
+      .catch(function () {{ b.disabled = false; said.className = 'oops'; said.textContent = 'Your message did not send. It is still here, so please try again in a few minutes.'; }});
+  }});
+}})();
+</script>
 ''')
 
 # ---- Page not found
@@ -160,4 +176,4 @@ urls = ['/', '/my-town/', '/games/my-town/', '/privacy/'] + (['/contact/'] if CO
 open(ROOT + '/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{BASE}{u}</loc></url>\n' for u in urls) + '</urlset>\n')
 open(ROOT + '/robots.txt', 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
 open(ROOT + '/.nojekyll', 'w').close()
-print('built', len(urls) - 1, 'pages and 404;', 'contact', CONTACT or 'left out, no address yet')
+print('built', len(urls) - 1, 'pages and 404;', 'contact', 'on' if CONTACT else 'left out, no key yet')
