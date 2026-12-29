@@ -124,6 +124,12 @@ page('/games/my-town/', 'My Town: free learning game for kindergarten to 3rd gra
 <div class="card"><h3>Talk about it after</h3><ul><li>What job did you try in the game today?</li><li>Who did it help?</li><li>What was the first step? What came next?</li></ul></div>
 <div class="card"><h3>Safety and privacy</h3><p>See how we keep kids safe and where the game is saved.</p><p class="btns">{btn('/privacy/', 'Safety and privacy', 'yellow')}</p></div>
 </div></section>
+<section class="tint" id="questions"><div class="wrap"><h2>Questions and answers</h2><div class="grid safe">
+<div class="card"><h3>Is it a good homeschool game for kindergarten?</h3><p>Yes. Kindergartners can add small numbers, spell short words, sort recycling and care for pets. The words can be read aloud. It is free.</p></div>
+<div class="card"><h3>Are there learning games for kids with no ads?</h3><p>Yes. My Town never shows ads, and there is nothing to buy.</p></div>
+<div class="card"><h3>Can my 2nd grader play for free with no sign-up?</h3><p>Yes. Open the page and tap Play. 2nd graders can add and subtract, tell time, spell words and write code for a robot.</p></div>
+<div class="card"><h3>Is there a vet game?</h3><p>Yes. At the Vet Clinic, kids weigh, feed, brush and bathe cats and dogs. They measure food and follow steps as they play.</p></div>
+</div></div></section>
 ''', share='share-my-town.jpg', extra=ld({'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'My Town', 'url': BASE + '/my-town/', 'image': BASE + '/share-my-town.jpg', 'description': 'A free learning game where kids explore a town, try real jobs and help people.', 'gamePlatform': 'Web browser', 'applicationCategory': 'Game', 'operatingSystem': 'Any', 'audience': {'@type': 'PeopleAudience', 'suggestedMinAge': 5, 'suggestedMaxAge': 10}, 'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'}, 'publisher': {'@type': 'Organization', 'name': 'Snug Harbor Games'}}))
 
 # ---- Privacy
