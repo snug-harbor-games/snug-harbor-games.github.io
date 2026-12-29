@@ -122,6 +122,15 @@
    ]
   },
   {
+   "h": "Maps and directions",
+   "li": [
+    "Follow directions to get from one place to another",
+    "Use up, down, left and right on a map",
+    "Use north, south, east and west",
+    "Count blocks along the streets"
+   ]
+  },
+  {
    "h": "Thinking ahead",
    "li": [
     "Think a few moves ahead in board games",
@@ -422,6 +431,19 @@
     ]
    },
    {
+    "h": "Maps and directions",
+    "p": [
+     "Follow directions like “Go left 2 blocks” to walk a lost pet home on a map.",
+     "<b>Geography&nbsp;1</b><br>Describe where places are, using direction and distance.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ],
+    "us": [
+     "C3 Framework, Social Studies",
+     "D2.Geo.2.K-2",
+     "Use maps to describe places."
+    ]
+   },
+   {
     "h": "Money",
     "p": [
      "Earn money, then spend it or save it for later.",
@@ -564,6 +586,19 @@
      "C3 Framework, Social Studies",
      "D2.Civ.14.K-2",
      "Describe how people have tried to improve their communities."
+    ]
+   },
+   {
+    "h": "Maps and directions",
+    "p": [
+     "Go north, south, east and west on a town map to take a lost pet home.",
+     "<b>Geography&nbsp;1</b><br>Use map symbols and a compass to find places.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ],
+    "us": [
+     "C3 Framework, Social Studies",
+     "D2.Geo.2.K-2",
+     "Use maps to describe places."
     ]
    },
    {
@@ -856,6 +891,7 @@
   "--c:#468a5e;--z:68%",
   "--c:#9a48b0;--z:70%",
   "--c:#e0457b;--z:74%",
+  "--z:100%;border:none",
   "--c:#c85c50"
  ],
  "noteUS": "The blue names are from national standards, put into plain words. States choose their own standards, so yours may be a little different. The money standards are the ones to reach by the end of 4th grade. My Town gives kids practice with these ideas. It does not teach a whole standard, and these groups have not reviewed it."
