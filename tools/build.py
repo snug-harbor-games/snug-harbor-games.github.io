@@ -134,11 +134,11 @@ page('/games/my-town/', 'My Town: free learning game for kindergarten to 3rd gra
 WRITE = more('If you write to us', '''<p>The contact form sends us your message, whether you are a parent, educator, or other, and your email address if you give it. We use them only to read your message and answer you.</p><p>A company called <a href="https://web3forms.com/">Web3Forms</a> delivers the message to our Gmail inbox. Please do not send a child's name, photo, or other details.</p>''') if CONTACT else ''
 OTHER = more('Other companies: GitHub and the read aloud voice', '''<ul><li>GitHub hosts this website and our games. It logs visitors' internet (IP) addresses for security. Read <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</li><li>The read aloud voice comes from your browser. Some browsers send the game's words to their own online voice service.</li></ul>''')
 card = lambda h, w: f'<div class="card"><h3>{h}</h3><p>{w}</p></div>'
-page('/privacy/', 'Safety and privacy | Snug Harbor Games', 'Snug Harbor games are safe for kids: no ads, no real money, no chat, no violence, no sexual content, no AI while they play, no accounts, and no tracking.', f'''
+page('/privacy/', 'Safety and privacy | Snug Harbor Games', 'Snug Harbor games are safe for kids: no ads, no real money, no chat, no violence, no adult content, no AI while they play, no accounts, and no tracking.', f'''
 <section class="hero"><div class="wrap center"><h1>Safety and privacy</h1><p class="big">This is true for every game we make.</p></div></section>
 <section class="band" id="safe"><div class="wrap"><h2>What kids will see</h2><div class="grid safe">
 {card('No violence or blood', 'People never fight or hurt each other. When kids play as a doctor or vet, the care is gentle. In one My Town math game, a small spaceship shoots lasers at rocks and other ships.')}
-{card('No sexual or suggestive content', 'There is no romance or adult humor. Our games are about learning, doing jobs, and helping others.')}
+{card('No adult content', 'There is no romance or adult humor. Our games are about learning, doing jobs, and helping others.')}
 {card('No ads and no real money', 'Our games never show ads or ask for real money. Kids earn play money in the game and choose how to spend it.')}
 {card('No strangers', 'There is no chat, and kids never play with people online. If a game needs another player, it is the computer.')}
 {card('No links to other websites', 'Our games never send kids to other websites or videos.')}
@@ -147,9 +147,9 @@ page('/privacy/', 'Safety and privacy | Snug Harbor Games', 'Snug Harbor games a
 <section class="band green" id="help"><div class="wrap"><h2>Help while they play</h2><div class="grid safe">
 {card('Activities are guided', 'Each activity has small steps. If your child gets stuck, a moving hand often shows what to do.')}
 {card('Words can be read aloud', 'Tap the yellow speaker next to the words to hear them.')}
-{card('It is easy to stop', 'The game saves by itself. There are no daily rewards or reminders to come back.')}
+{card('It is easy to stop', 'The game saves by itself. There are no daily rewards, streaks, or reminders to come back. There is no built-in timer, so you decide when play time is over.')}
 </div></div></section>
-<section class="band" id="privacy"><div class="wrap"><h2>Your child's privacy</h2><p>We do not collect information about your child. Our games never ask for a name, age, email, or photo, and never use the camera, microphone, or location.</p>
+<section class="band" id="privacy"><div class="wrap"><h2>Your child's privacy</h2><p>We do not collect information about your child. Our games never ask for a name, age, gender, email, or photo, and never use the camera, microphone, or location.</p>
 {more('Accounts and tracking', '<p>There are no accounts, cookies, or tracking. We have no information about players, so there is nothing to sell or share.</p>')}
 {more('Where games are saved', '<p>Games are saved in the web browser on your own device. We never see them.</p><p>To move a My Town game to another device, open Settings and tap Save. This makes a small file on your device. It is not sent to us.</p>')}
 {more('How to erase a saved game', "<ul><li>In My Town, open Settings and tap Start over.</li><li>To remove one player, tap For grown-ups on the title screen, then How it works.</li><li>To erase every saved game on a device, clear the browser's data for this website.</li></ul>")}
