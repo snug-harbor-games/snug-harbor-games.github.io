@@ -60,7 +60,7 @@ yes = lambda items: '<ul class="yes">' + ''.join(f'<li>{CHECK}{i}</li>' for i in
 btn = lambda href, words, c='green', icon='': f'<a class="btn {c}" href="{href}">{icon}{words}</a>'
 pic = lambda n, alt, w=900, h=578, lazy=True: f'<img src="/img/{n}.webp" width="{w}" height="{h}" alt="{e(alt)}"{" loading=lazy" if lazy else ""}>'
 
-PROMISES = ['No violence', 'No sexual content', 'No ads', 'Nothing to buy', 'No sign-up', 'No chat or strangers', 'No links to other websites', 'No AI while kids play']
+PROMISES = ['No violence', 'No adult content', 'No ads', 'Nothing to buy', 'No sign-up', 'No chat or strangers', 'No links to other websites', 'No AI while kids play']
 SAFELINE = f'''<section class="band sky"><div class="wrap promise"><p class="big">Our games have no ads, no chat, and nothing to buy.</p>{btn('/privacy/', 'Safety and privacy', 'yellow')}</div></section>'''
 
 # ---- Home
