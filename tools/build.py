@@ -61,17 +61,17 @@ btn = lambda href, words, c='green', icon='': f'<a class="btn {c}" href="{href}"
 pic = lambda n, alt, w=900, h=578, lazy=True: f'<img src="/img/{n}.webp" width="{w}" height="{h}" alt="{e(alt)}"{" loading=lazy" if lazy else ""}>'
 
 PROMISES = ['No ads', 'Nothing to buy', 'No sign-up', 'No chat or strangers', 'No links to other websites', 'No AI while kids play']
-SAFELINE = f'''<section class="band sky"><div class="wrap promise"><p class="big">Our games have no ads, no chat and nothing to buy.</p>{btn('/privacy/', 'Safety and privacy', 'yellow')}</div></section>'''
+SAFELINE = f'''<section class="band sky"><div class="wrap promise"><p class="big">Our games have no ads, no chat, and nothing to buy.</p>{btn('/privacy/', 'Safety and privacy', 'yellow')}</div></section>'''
 
 # ---- Home
-page('/', 'Snug Harbor Games | Free learning games for kids', 'Free online games for kids from Snug Harbor Games, for homeschool, home and the classroom. They practice math, reading, science and more. No ads or sign-up.', f'''
+page('/', 'Snug Harbor Games | Free learning games for kids', 'Free online games for kids from Snug Harbor Games, for homeschool, home, and the classroom. They practice math, reading, science, and more. No ads or sign-up.', f'''
 <section class="hero"><div class="wrap two">
   <img class="logo" src="/img/logo.webp" width="480" height="481" alt="Snug Harbor: a black dog on the dock of a small harbor house">
-  <div><h1>Snug Harbor Games</h1><p class="big">We make free learning games for kids.</p><p>Designed by educators for home, homeschool, the classroom and after school.</p></div>
+  <div><h1>Snug Harbor Games</h1><p class="big">We make free learning games for kids.</p><p>Designed by educators for home, homeschool, the classroom, and after school.</p></div>
 </div></section>
 <section class="wrap" id="games"><h2>Our games</h2>
 <article class="card game"><a href="/games/my-town/" tabindex="-1" aria-hidden="true">{pic('my-town-title', '', 1200, 750, False)}</a>
-  <div><h3>My Town</h3><p class="ages">Ages 5 to 10</p><p>Explore a town, try real jobs and help people. Care for pets, bake a cake, drive a robot, paint a picture and more.</p>
+  <div><h3>My Town</h3><p class="ages">Ages 5 to 10</p><p>Explore a town, try real jobs, and help people. Care for pets, bake a cake, drive a robot, paint a picture, and more.</p>
   <p class="btns">{btn('/my-town/', 'Play', 'green', PLAY)}{btn('/games/my-town/', 'See inside', 'blue')}</p></div></article>
 <div class="card soon">{pic('dog-blocks', 'A black dog resting on toy blocks', 440, 466)}<h3>More games coming soon</h3></div>
 </section>
@@ -80,11 +80,11 @@ page('/', 'Snug Harbor Games | Free learning games for kids', 'Free online games
  + ld({'@context': 'https://schema.org', '@type': 'Organization', 'name': 'Snug Harbor Games', 'url': BASE + '/', 'logo': BASE + '/icon-192.png'}))
 
 # ---- About: its own page, so the word About always opens something (on Home it only jumped to words already on the screen; Mac, Dec 29, 2026)
-page('/about/', 'About | Snug Harbor Games', 'Snug Harbor Games makes free educational games for children, designed by educators. No ads, no purchases and no collecting information about your child.', f'''
+page('/about/', 'About | Snug Harbor Games', 'Snug Harbor Games makes free educational games for children, designed by educators. No ads, no purchases, and no collecting information about your child.', f'''
 <section class="hero"><div class="wrap center"><h1>About Snug Harbor</h1><p class="big">Learning games designed by educators.</p></div></section>
 <section class="wrap"><div class="card about">{pic('moon', 'A black dog asleep on a crescent moon by a lighthouse', 440, 473, False)}<div>
-<p>Snug Harbor makes free learning games for children to play at home, at school and after school.</p>
-<p>Children learn best by doing. In our games, they solve problems, make their own choices and practice real skills at their own pace.</p>
+<p>Snug Harbor makes free learning games for children to play at home, at school, and after school.</p>
+<p>Children learn best by doing. In our games, they solve problems, make their own choices, and practice real skills at their own pace.</p>
 <p class="btns">{btn('/#games', 'Our games', 'green')}</p></div></div>
 <h2>In every game</h2>{yes(PROMISES)}
 <p class="btns">{btn('/privacy/', 'Safety and privacy', 'yellow')}</p></section>
@@ -100,17 +100,17 @@ more = lambda h, inside: f'<details><summary>{h}</summary><div class="inside">{i
 # ---- My Town. Each part has its own color, so inside pictures and outside pictures never run together. In What kids learn only the picked grade shows, and the standards stay hidden until asked for
 picks = [(n, grade(g)) for n, g in zip(names, F['grades'])] + [('All grades', areas)]
 shots = [('play-vet', 'Care for pets', 'The Vet Clinic, with cats and dogs waiting for care'), ('play-cafe', 'Bake from a recipe', 'A cupcake recipe with ingredients and a mixing bowl'), ('play-robots', 'Drive a robot', 'A robot course with orange cones and a red flag'),
- ('play-waste', 'Sort recycling', 'Bins for plastic, cans and paper, with recycling to sort'), ('play-pizza', 'Make a pizza', 'Pizza dough with bowls of sauce, cheese and pepperoni'), ('play-art', 'Paint a picture', 'Three pictures to paint: a hot air balloon, flowers and a sailboat')]
+ ('play-waste', 'Sort recycling', 'Bins for plastic, cans and paper, with recycling to sort'), ('play-pizza', 'Make a pizza', 'Pizza dough with bowls of sauce, cheese and pepperoni'), ('play-art', 'Paint a picture', 'Three pictures to paint: a hot air balloon, flowers, and a sailboat')]
 places = [('vet-clinic', 'Vet Clinic', 'Feed, weigh, brush and bathe cats and dogs.'), ('hospital', 'Hospital', 'Help with checkups, scans and surgery.'), ('school', 'School', 'Drive a robot, read a clock, test materials, play music and paint.'),
  ('restaurant', 'Restaurant', 'Cook as the chef or order a meal.'), ('community-cafe', 'Community Cafe', 'Follow a recipe, bake, and pack food for families.'), ('waste', 'Waste and Recycling Center', 'Sort recycling, make compost and see where trash goes.'),
  ('police', 'Police Station', 'Find lost things and take lost pets home.'), ('hair-salon', 'Hair Salon', 'Pick a new hairstyle.'), ('department-store', 'Department Store', 'Spend play money on clothes, games and more.'), ('play-center', 'Arcade', 'Play math, spelling, clock and driving games.'), ('rec-center', 'Rec Center', 'Play soccer, basketball, tennis and more.')]
-page('/games/my-town/', 'My Town: free learning game for kindergarten to 3rd grade | Snug Harbor Games', 'My Town is a free online game from Snug Harbor Games for ages 5 to 10. Kids try real jobs and practice math, reading and science at home, homeschool or school.', f'''
-<section class="hero"><div class="wrap center"><h1>My Town</h1><p class="big">Learn, play and help out around town.</p><p class="ages">Ages 5 to 10</p><p class="btns">{btn('/my-town/', 'Play', 'green large', PLAY)}</p><p class="small">Play on a computer, iPad or phone. There is nothing to download.</p></div></section>
+page('/games/my-town/', 'My Town: free learning game for kindergarten to 3rd grade | Snug Harbor Games', 'My Town is a free online game from Snug Harbor Games for ages 5 to 10. Kids try real jobs and practice math, reading, and science at home, homeschool, or school.', f'''
+<section class="hero"><div class="wrap center"><h1>My Town</h1><p class="big">Learn, play, and help out around town.</p><p class="ages">Ages 5 to 10</p><p class="btns">{btn('/my-town/', 'Play', 'green large', PLAY)}</p><p class="small">Play on a computer, iPad, or phone. There is nothing to download.</p></div></section>
 <section class="band" id="inside"><div class="wrap"><h2>Look inside</h2><p>Kids try real jobs and help people around town.</p>
 <div class="inside-pics">{''.join(f'<figure>{pic(p, a)}<figcaption>{t}</figcaption></figure>' for p, t, a in shots)}</div></div></section>
 <section class="band green" id="places"><div class="wrap"><h2>Places to visit</h2><p>Kids choose where to go. Each building has different things to do.</p>
 <ul class="town">{''.join(f'<li><img src="/img/b-{i}.webp" alt="" loading="lazy"><div><h3>{t}</h3><p>{w}</p></div></li>' for i, t, w in places)}</ul></div></section>
-<section class="band" id="learn"><div class="wrap"><h2>What kids learn</h2><p>My Town is for kindergarten, 1st, 2nd and 3rd grade. In the arcade games, math and spelling get harder or easier to fit your child.</p>
+<section class="band" id="learn"><div class="wrap"><h2>What kids learn</h2><p>My Town is for kindergarten, 1st, 2nd, and 3rd grade. In the arcade games, math and spelling get harder or easier to fit your child.</p>
 <fieldset class="who grades"><legend>Pick a grade to see what kids practice</legend><div>{''.join(f'<label><input type="radio" name="grade" id="g{i}" autocomplete="off"><span>{n}</span></label>' for i, (n, _) in enumerate(picks))}</div></fieldset>
 <ul class="subjects">{''.join(f'<li>{icon(a["h"])}{e(a["h"])}</li>' for a in F['areas'])}</ul>
 <div class="showstd"><label class="switch"><input type="checkbox" id="std" autocomplete="off"><span>Show learning standards</span></label>
@@ -120,20 +120,20 @@ page('/games/my-town/', 'My Town: free learning game for kindergarten to 3rd gra
 {''.join(f'<div class="pick g{i}"><h3 class="gname">{n}</h3><ul class="grid learn">{li}</ul></div>' for i, (n, li) in enumerate(picks))}
 <p class="small us">{e(F['noteUS'])}</p><p class="small co">{e(F['note'])}</p></div></section>
 <section class="band lilac" id="homeschool"><div class="wrap"><h2>For homeschool and the classroom</h2><p>My Town is free extra practice. It does not replace a full curriculum.</p>
-{more('Homeschool', '<ul><li>Pick a subject, such as math, spelling, science or coding. Then visit a building that goes with it.</li><li>Brothers and sisters can take turns on one device. Up to 4 children can each have their own saved game.</li></ul>')}
+{more('Homeschool', '<ul><li>Pick a subject, such as math, spelling, science, or coding. Then visit a building that goes with it.</li><li>Brothers and sisters can take turns on one device. Up to 4 children can each have their own saved game.</li></ul>')}
 {more('Classroom', '<ul><li>There are no accounts to make and nothing to download.</li><li>Students can play on their own while you work with a small group.</li><li>Games are saved on each device, so students should use the same one each time.</li></ul>')}
 {more('Questions to ask after playing', '<ul><li>What job did you try?</li><li>Who did you help?</li><li>What did you do first? What came next?</li></ul>')}
 </div></section>
 <section class="band" id="know"><div class="wrap"><h2>Good to know</h2>
 <div class="card space">{pic('play-space', 'The space game: the problem 4 + 1, three rocks with numbers, and a small spaceship shooting lasers at the rock that says 5', 960, 666)}<div><h3>One arcade game has lasers</h3><p>In this math game, a small spaceship shoots lasers at the rock with the right answer. It also shoots at flying saucers and other ships, and some shoot back.</p><p>There are no people in this game.</p></div></div></div></section>
 {SAFELINE}
-''', share='share-my-town.jpg', extra=ld({'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'My Town', 'url': BASE + '/my-town/', 'image': BASE + '/share-my-town.jpg', 'description': 'A free learning game where kids explore a town, try real jobs and help people.', 'gamePlatform': 'Web browser', 'applicationCategory': 'Game', 'operatingSystem': 'Any', 'audience': {'@type': 'PeopleAudience', 'suggestedMinAge': 5, 'suggestedMaxAge': 10}, 'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'}, 'publisher': {'@type': 'Organization', 'name': 'Snug Harbor Games'}}))
+''', share='share-my-town.jpg', extra=ld({'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'My Town', 'url': BASE + '/my-town/', 'image': BASE + '/share-my-town.jpg', 'description': 'A free learning game where kids explore a town, try real jobs, and help people.', 'gamePlatform': 'Web browser', 'applicationCategory': 'Game', 'operatingSystem': 'Any', 'audience': {'@type': 'PeopleAudience', 'suggestedMinAge': 5, 'suggestedMaxAge': 10}, 'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'}, 'publisher': {'@type': 'Organization', 'name': 'Snug Harbor Games'}}))
 
 # ---- Privacy
-WRITE = more('If you write to us', '''<p>The contact form sends us your message, whether you are a parent, educator or other, and your email address if you give it. We use them only to read your message and answer you.</p><p>A company called <a href="https://web3forms.com/">Web3Forms</a> delivers the message to our Gmail inbox. Please do not send a child's name, photo or other details.</p>''') if CONTACT else ''
+WRITE = more('If you write to us', '''<p>The contact form sends us your message, whether you are a parent, educator, or other, and your email address if you give it. We use them only to read your message and answer you.</p><p>A company called <a href="https://web3forms.com/">Web3Forms</a> delivers the message to our Gmail inbox. Please do not send a child's name, photo, or other details.</p>''') if CONTACT else ''
 OTHER = more('Other companies: GitHub and the read aloud voice', '''<ul><li>GitHub hosts this website and our games. It logs visitors' internet (IP) addresses for security. Read <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</li><li>The read aloud voice comes from your browser. Some browsers send the game's words to their own online voice service.</li></ul>''')
 card = lambda h, w: f'<div class="card"><h3>{h}</h3><p>{w}</p></div>'
-page('/privacy/', 'Safety and privacy | Snug Harbor Games', 'Snug Harbor games are safe for kids: no ads, no real money, no chat, no blood or graphic images, no AI while they play, no accounts and no tracking.', f'''
+page('/privacy/', 'Safety and privacy | Snug Harbor Games', 'Snug Harbor games are safe for kids: no ads, no real money, no chat, no blood or graphic images, no AI while they play, no accounts, and no tracking.', f'''
 <section class="hero"><div class="wrap center"><h1>Safety and privacy</h1><p class="big">This is true for every game we make.</p></div></section>
 <section class="band" id="safe"><div class="wrap"><h2>What kids will see</h2><div class="grid safe">
 {card('No blood or graphic images', 'When kids play as a doctor or vet, the care is gentle. People never fight each other.')}
@@ -147,8 +147,8 @@ page('/privacy/', 'Safety and privacy | Snug Harbor Games', 'Snug Harbor games a
 {card('Words can be read aloud', 'Tap the yellow speaker next to the words to hear them.')}
 {card('It is easy to stop', 'The game saves by itself. There are no daily rewards or reminders to come back.')}
 </div></div></section>
-<section class="band" id="privacy"><div class="wrap"><h2>Your child's privacy</h2><p>We do not collect information about your child. Our games never ask for a name, age, email or photo, and never use the camera, microphone or location.</p>
-{more('Accounts and tracking', '<p>There are no accounts, cookies or tracking. We have no information about players, so there is nothing to sell or share.</p>')}
+<section class="band" id="privacy"><div class="wrap"><h2>Your child's privacy</h2><p>We do not collect information about your child. Our games never ask for a name, age, email, or photo, and never use the camera, microphone, or location.</p>
+{more('Accounts and tracking', '<p>There are no accounts, cookies, or tracking. We have no information about players, so there is nothing to sell or share.</p>')}
 {more('Where games are saved', '<p>Games are saved in the web browser on your own device. We never see them.</p><p>To move a My Town game to another device, open Settings and tap Save. This makes a small file on your device. It is not sent to us.</p>')}
 {more('How to erase a saved game', "<ul><li>In My Town, open Settings and tap Start over.</li><li>To remove one player, tap For grown-ups on the title screen, then How it works.</li><li>To erase every saved game on a device, clear the browser's data for this website.</li></ul>")}
 {OTHER}
@@ -158,13 +158,13 @@ page('/privacy/', 'Safety and privacy | Snug Harbor Games', 'Snug Harbor games a
 
 # ---- Contact
 if CONTACT:
-    page('/contact/', 'Contact | Snug Harbor Games', 'Send Snug Harbor Games a question, an idea or a problem in one of our games.', f'''
-<section class="hero"><div class="wrap center"><h1>Contact us</h1><p class="big">Questions, ideas and problems are all welcome.</p></div></section>
+    page('/contact/', 'Contact | Snug Harbor Games', 'Send Snug Harbor Games a question, an idea, or a problem in one of our games.', f'''
+<section class="hero"><div class="wrap center"><h1>Contact us</h1><p class="big">Questions, ideas, and problems are all welcome.</p></div></section>
 <section class="wrap read"><form class="card contact" id="contact" action="https://api.web3forms.com/submit" method="post">
 <input type="hidden" name="access_key" value="{CONTACT}"><input type="hidden" name="subject" value="Message from the Snug Harbor Games website"><input type="hidden" name="from_name" value="Snug Harbor Games website"><input type="checkbox" name="botcheck" class="trap" tabindex="-1" aria-hidden="true">
 <fieldset><legend>I am a</legend><div class="who">{''.join(f'<label><input type="radio" name="I am" value="{w}" required><span>{w}</span></label>' for w in ('Parent or guardian', 'Educator', 'Other'))}</div></fieldset>
 <label class="field" for="msg">Your message</label><textarea id="msg" name="message" rows="7" maxlength="4000" required aria-describedby="hint"></textarea>
-<p class="small" id="hint">If something is not working, tell us which game you were in and if you were on a computer, iPad or phone. Please do not send a child's name, photo or other details.</p>
+<p class="small" id="hint">If something is not working, tell us which game you were in and if you were on a computer, iPad, or phone. Please do not send a child's name, photo, or other details.</p>
 <label class="field" for="mail">Your email, if you want a reply</label><input id="mail" type="email" name="email" autocomplete="email" maxlength="200">
 <p class="btns"><button class="btn green" type="submit">Send</button></p><p id="said" role="status"></p>
 </form></section>

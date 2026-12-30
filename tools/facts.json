@@ -16,7 +16,7 @@
   {
    "h": "Reading and spelling",
    "li": [
-    "See a picture, hear the word and spell it, one letter at a time",
+    "See a picture, hear the word, and spell it, one letter at a time",
     "Match sounds to letters",
     "Move from 3-letter words to longer ones",
     "Choose the word that fits a sentence",
@@ -26,15 +26,15 @@
   {
    "h": "Science",
    "li": [
-    "Test materials to find the best one for an umbrella, a window or a pillow",
-    "Learn words like waterproof, transparent, flexible and reflective",
+    "Test materials to find the best one for an umbrella, a window, or a pillow",
+    "Learn words like waterproof, transparent, flexible, and reflective",
     "See what happens when a test does not work, then try again"
    ]
   },
   {
    "h": "Engineering",
    "li": [
-    "Ask, plan, create and test to solve a problem",
+    "Ask, plan, create, and test to solve a problem",
     "Learn how trash can pollute water and build a way to stop it",
     "Put the steps of a plan in the right order",
     "Compare what changed before and after"
@@ -53,7 +53,7 @@
    "h": "Caring for Earth",
    "li": [
     "Sort recycling and keep it out of the trash",
-    "Learn what things are made of, such as paper, metal and plastic",
+    "Learn what things are made of, such as paper, metal, and plastic",
     "See how recycling is made into new things",
     "Turn food scraps and leaves into soil that helps plants grow",
     "Find out where trash goes"
@@ -63,8 +63,8 @@
    "h": "Health and the body",
    "li": [
     "Learn what happens at a checkup",
-    "Check a heartbeat, temperature and ears",
-    "Learn what X-rays, CT scans and MRIs show",
+    "Check a heartbeat, temperature, and ears",
+    "Learn what X-rays, CT scans, and MRIs show",
     "Learn why doctors scrub their hands for 20 seconds",
     "See how a surgeon helps a patient, with no blood"
    ]
@@ -72,23 +72,23 @@
   {
    "h": "Food and health",
    "li": [
-    "Follow a recipe: measure, mix and bake",
-    "Choose from different meals, fruits, vegetables and treats",
+    "Follow a recipe: measure, mix, and bake",
+    "Choose from different meals, fruits, vegetables, and treats",
     "See how eating well and being active work together"
    ]
   },
   {
    "h": "Caring for animals",
    "li": [
-    "Give cats and dogs food, water and playtime",
+    "Give cats and dogs food, water, and playtime",
     "Weigh a pet and measure its food",
-    "Brush fur, bathe dogs and trim cats’ nails"
+    "Brush fur, bathe dogs, and trim cats’ nails"
    ]
   },
   {
    "h": "Careers and community",
    "li": [
-    "Try jobs like vet, baker, surgeon and engineer",
+    "Try jobs like vet, baker, surgeon, and engineer",
     "Learn the tools and steps each job uses",
     "See how each worker helps other people",
     "Pack food for families who need it"
@@ -100,14 +100,14 @@
     "Earn play money by working",
     "Compare prices and choose what to buy",
     "Save for something that costs more",
-    "Track money earned, spent and left"
+    "Track money earned, spent, and left"
    ]
   },
   {
    "h": "Music",
    "li": [
     "Listen to notes and play them back",
-    "Match written notes to a piano, guitar or drums",
+    "Match written notes to a piano, guitar, or drums",
     "Play a song with a steady beat",
     "Move on to harder songs with practice"
    ]
@@ -125,8 +125,8 @@
    "h": "Maps and directions",
    "li": [
     "Follow directions to get from one place to another",
-    "Use up, down, left and right on a map",
-    "Use north, south, east and west",
+    "Use up, down, left, and right on a map",
+    "Use north, south, east, and west",
     "Count blocks along the streets"
    ]
   },
@@ -184,14 +184,14 @@
    {
     "h": "Caring for Earth",
     "p": [
-     "Sort recycling, make compost and help keep the water clean.",
-     "<b>Earth and Space Science&nbsp;2</b><br>Share ways to help the land, water and air.",
+     "Sort recycling, make compost, and help keep the water clean.",
+     "<b>Earth and Space Science&nbsp;2</b><br>Share ways to help the land, water, and air.",
      "<b>Essential Skill:</b> Civic Engagement"
     ],
     "us": [
      "Next Generation Science Standards",
      "K-ESS3-3",
-     "Share ways people can do less harm to the land, water and air."
+     "Share ways people can do less harm to the land, water, and air."
     ]
    },
    {
@@ -275,7 +275,7 @@
    {
     "h": "Music",
     "p": [
-     "Play a short song on the piano, guitar or drums.",
+     "Play a short song on the piano, guitar, or drums.",
      "<b>Music: Expression of Music&nbsp;2</b><br>Perform simple songs with the right notes and rhythm.",
      "<b>Essential Skill:</b> Perseverance and Resilience"
     ],
@@ -288,7 +288,7 @@
    {
     "h": "Art",
     "p": [
-     "Mix paints, use a brush and clean it after.",
+     "Mix paints, use a brush, and clean it after.",
      "<b>Visual Arts: Invent and Discover to Create&nbsp;1</b><br>Explore art tools and materials and use them with care.",
      "<b>Essential Skill:</b> Creativity and Innovation"
     ],
@@ -368,7 +368,7 @@
    {
     "h": "Engineering",
     "p": [
-     "Keep a landfill from polluting water in four steps: ask, plan, create and test.",
+     "Keep a landfill from polluting water in four steps: ask, plan, create, and test.",
      "<b>Computer Science: Computational Thinking&nbsp;2</b><br>Break a big problem into smaller parts.",
      "<b>Essential Skill:</b> Critical Thinking"
     ],
@@ -394,7 +394,7 @@
    {
     "h": "Health and the body",
     "p": [
-     "Help a doctor check a patient's heart, temperature and ears.",
+     "Help a doctor check a patient's heart, temperature, and ears.",
      "<b>Health: Social and Emotional Wellness&nbsp;2</b><br>Know trusted adults who help people stay healthy, such as doctors.",
      "<b>Essential Skill:</b> Social Awareness"
     ],
@@ -447,7 +447,7 @@
     "h": "Money",
     "p": [
      "Earn money, then spend it or save it for later.",
-     "<b>Personal Financial Literacy&nbsp;1</b><br>Plan how to spend, share and save money.",
+     "<b>Personal Financial Literacy&nbsp;1</b><br>Plan how to spend, share, and save money.",
      "<b>Essential Skill:</b> Self-Advocacy and Initiative"
     ],
     "us": [
@@ -472,7 +472,7 @@
    {
     "h": "Art",
     "p": [
-     "Make a painting in order: mix colors, paint, clean the brush and add a frame.",
+     "Make a painting in order: mix colors, paint, clean the brush, and add a frame.",
      "<b>Visual Arts: Invent and Discover to Create&nbsp;1</b><br>Describe the steps used to make art.",
      "<b>Essential Skill:</b> Creativity and Innovation"
     ],
@@ -513,7 +513,7 @@
    {
     "h": "Math",
     "p": [
-     "Check a student's math, find the wrong answer and fix it.",
+     "Check a student's math, find the wrong answer, and fix it.",
      "<b>Number and Quantity, 2.NBT.B</b><br>Add and subtract within 100.",
      "<b>Essential Skill:</b> Critical Thinking"
     ],
@@ -552,7 +552,7 @@
    {
     "h": "Science",
     "p": [
-     "Test three materials to find the best one for an umbrella, a pillow and more.",
+     "Test three materials to find the best one for an umbrella, a pillow, and more.",
      "<b>Physical Science&nbsp;1</b><br>Test materials to find which has the best properties for a job.",
      "<b>Essential Skill:</b> Critical Thinking"
     ],
@@ -578,7 +578,7 @@
    {
     "h": "Careers and community",
     "p": [
-     "Recycle, keep trash from polluting water and pack food for families.",
+     "Recycle, keep trash from polluting water, and pack food for families.",
      "<b>Civics&nbsp;1</b><br>Look at how ideas and actions can improve a community.",
      "<b>Essential Skill:</b> Civic Engagement"
     ],
@@ -591,7 +591,7 @@
    {
     "h": "Maps and directions",
     "p": [
-     "Go north, south, east and west on a town map to take a lost pet home.",
+     "Go north, south, east, and west on a town map to take a lost pet home.",
      "<b>Geography&nbsp;1</b><br>Use map symbols and a compass to find places.",
      "<b>Essential Skill:</b> Critical Thinking"
     ],
@@ -643,7 +643,7 @@
    {
     "h": "Art",
     "p": [
-     "Choose a picture, mix your colors and frame the finished painting.",
+     "Choose a picture, mix your colors, and frame the finished painting.",
      "<b>Visual Arts: Invent and Discover to Create&nbsp;1</b><br>Plan and create finished works of art.",
      "<b>Essential Skill:</b> Creativity and Innovation"
     ],
@@ -750,7 +750,7 @@
     "h": "Health and the body",
     "p": [
      "Look at X-rays and scans to see inside the body.",
-     "<b>Physical Education: Physical and Personal Wellness&nbsp;2</b><br>Understand that the body has bones, organs and other parts.",
+     "<b>Physical Education: Physical and Personal Wellness&nbsp;2</b><br>Understand that the body has bones, organs, and other parts.",
      "<b>Essential Skill:</b> Critical Thinking"
     ],
     "us": [
@@ -762,7 +762,7 @@
    {
     "h": "Food and health",
     "p": [
-     "Balance meals, fruits, vegetables and treats.",
+     "Balance meals, fruits, vegetables, and treats.",
      "<b>Health: Physical and Personal Wellness&nbsp;1</b><br>Make good food choices and eat treats in moderation.",
      "<b>Essential Skill:</b> Self-Management"
     ],
@@ -830,8 +830,8 @@
   [
    "Your child's privacy",
    [
-    "The game never asks for a name, age, gender, email or photo. There is nowhere to type.",
-    "It never uses the camera, microphone or location.",
+    "The game never asks for a name, age, gender, email, or photo. There is nowhere to type.",
+    "It never uses the camera, microphone, or location.",
     "The game saves on your own device. We never see it. Clearing the browser's data erases it.",
     "We do not track players. GitHub, the company that hosts this website, logs visitors' internet (IP) addresses for security."
    ]
@@ -839,7 +839,7 @@
   [
    "No strangers",
    [
-    "Kids play on their own. They can't meet, message or see anyone online.",
+    "Kids play on their own. They can't meet, message, or see anyone online.",
     "When a game has another player, it is the computer.",
     "There are no links to other websites or videos."
    ]
@@ -847,7 +847,7 @@
   [
    "What kids will see",
    [
-    "Kids help people, care for pets, cook, build, make art and play sports.",
+    "Kids help people, care for pets, cook, build, make art, and play sports.",
     "When kids play as a doctor or vet, the care is gentle and there is no blood.",
     "People never fight each other. In one arcade math game, a small spaceship shoots lasers at rocks and other ships."
    ]
@@ -862,7 +862,7 @@
   [
    "Easy to stop",
    [
-    "There are no daily rewards, streaks or notifications calling kids back.",
+    "There are no daily rewards, streaks, or notifications calling kids back.",
     "The game saves as kids play, so they can come back another day.",
     "There is no built-in timer. You decide when play time is over."
    ]
