@@ -60,7 +60,7 @@ yes = lambda items: '<ul class="yes">' + ''.join(f'<li>{CHECK}{i}</li>' for i in
 btn = lambda href, words, c='green', icon='': f'<a class="btn {c}" href="{href}">{icon}{words}</a>'
 pic = lambda n, alt, w=900, h=578, lazy=True: f'<img src="/img/{n}.webp" width="{w}" height="{h}" alt="{e(alt)}"{" loading=lazy" if lazy else ""}>'
 
-PROMISES = ['No ads', 'Nothing to buy', 'No sign-up', 'No chat or strangers', 'No links to other websites', 'No AI while kids play']
+PROMISES = ['No violence', 'No sexual content', 'No ads', 'Nothing to buy', 'No sign-up', 'No chat or strangers', 'No links to other websites', 'No AI while kids play']
 SAFELINE = f'''<section class="band sky"><div class="wrap promise"><p class="big">Our games have no ads, no chat, and nothing to buy.</p>{btn('/privacy/', 'Safety and privacy', 'yellow')}</div></section>'''
 
 # ---- Home
@@ -133,10 +133,11 @@ page('/games/my-town/', 'My Town: free learning game for kindergarten to 3rd gra
 WRITE = more('If you write to us', '''<p>The contact form sends us your message, whether you are a parent, educator, or other, and your email address if you give it. We use them only to read your message and answer you.</p><p>A company called <a href="https://web3forms.com/">Web3Forms</a> delivers the message to our Gmail inbox. Please do not send a child's name, photo, or other details.</p>''') if CONTACT else ''
 OTHER = more('Other companies: GitHub and the read aloud voice', '''<ul><li>GitHub hosts this website and our games. It logs visitors' internet (IP) addresses for security. Read <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</li><li>The read aloud voice comes from your browser. Some browsers send the game's words to their own online voice service.</li></ul>''')
 card = lambda h, w: f'<div class="card"><h3>{h}</h3><p>{w}</p></div>'
-page('/privacy/', 'Safety and privacy | Snug Harbor Games', 'Snug Harbor games are safe for kids: no ads, no real money, no chat, no blood or graphic images, no AI while they play, no accounts, and no tracking.', f'''
+page('/privacy/', 'Safety and privacy | Snug Harbor Games', 'Snug Harbor games are safe for kids: no ads, no real money, no chat, no violence, no sexual content, no AI while they play, no accounts, and no tracking.', f'''
 <section class="hero"><div class="wrap center"><h1>Safety and privacy</h1><p class="big">This is true for every game we make.</p></div></section>
 <section class="band" id="safe"><div class="wrap"><h2>What kids will see</h2><div class="grid safe">
-{card('No blood or graphic images', 'When kids play as a doctor or vet, the care is gentle. People never fight each other.')}
+{card('No violence or blood', 'People never fight or hurt each other. When kids play as a doctor or vet, the care is gentle. In one My Town math game, a small spaceship shoots lasers at rocks and other ships.')}
+{card('No sexual or suggestive content', 'There is no romance or adult humor. Our games are about learning, doing jobs, and helping others.')}
 {card('No ads and no real money', 'Our games never show ads or ask for real money. Kids earn play money in the game and choose how to spend it.')}
 {card('No strangers', 'There is no chat, and kids never play with people online. If a game needs another player, it is the computer.')}
 {card('No links to other websites', 'Our games never send kids to other websites or videos.')}
