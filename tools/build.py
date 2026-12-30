@@ -70,7 +70,7 @@ page('/', 'Snug Harbor Games | Free learning games for kids', 'Free online games
   <div><h1>Snug Harbor Games</h1><p class="big">We make free learning games for kids.</p><p>Designed by educators for home, homeschool, the classroom, and after school.</p></div>
 </div></section>
 <section class="wrap" id="games"><h2>Our games</h2>
-<article class="card game"><a href="/games/my-town/" tabindex="-1" aria-hidden="true">{pic('my-town-title', '', 1200, 750, False)}</a>
+<article class="card game"><a href="/games/my-town/" tabindex="-1" aria-hidden="true">{pic('my-town-title', '', 1200, 750, False).replace('.webp', '.webp?v=2')}</a>
   <div><h3>My Town</h3><p class="ages">Ages 5 to 10</p><p>Explore a town, try real jobs, and help people. Care for pets, bake a cake, drive a robot, paint a picture, and more.</p>
   <p class="btns">{btn('/my-town/', 'Play', 'green', PLAY)}{btn('/games/my-town/', 'See inside', 'blue')}</p></div></article>
 <div class="card soon">{pic('dog-blocks', 'A black dog resting on toy blocks', 440, 466)}<h3>More games coming soon</h3></div>
@@ -100,16 +100,16 @@ more = lambda h, inside: f'<details><summary>{h}</summary><div class="inside">{i
 # ---- My Town. Each part has its own color, so inside pictures and outside pictures never run together. In What kids learn only the picked grade shows, and the standards stay hidden until asked for
 picks = [(n, grade(g)) for n, g in zip(names, F['grades'])] + [('All grades', areas)]
 shots = [('play-vet', 'Care for pets', 'The Vet Clinic, with cats and dogs waiting for care'), ('play-cafe', 'Bake from a recipe', 'A cupcake recipe with ingredients and a mixing bowl'), ('play-robots', 'Drive a robot', 'A robot course with orange cones and a red flag'),
- ('play-waste', 'Sort recycling', 'Bins for plastic, cans and paper, with recycling to sort'), ('play-pizza', 'Make a pizza', 'Pizza dough with bowls of sauce, cheese and pepperoni'), ('play-art', 'Paint a picture', 'Three pictures to paint: a hot air balloon, flowers, and a sailboat')]
-places = [('vet-clinic', 'Vet Clinic', 'Feed, weigh, brush and bathe cats and dogs.'), ('hospital', 'Hospital', 'Help with checkups, scans and surgery.'), ('school', 'School', 'Drive a robot, read a clock, test materials, play music and paint.'),
- ('restaurant', 'Restaurant', 'Cook as the chef or order a meal.'), ('community-cafe', 'Community Cafe', 'Follow a recipe, bake, and pack food for families.'), ('waste', 'Waste and Recycling Center', 'Sort recycling, make compost and see where trash goes.'),
- ('police', 'Police Station', 'Find lost things and take lost pets home.'), ('hair-salon', 'Hair Salon', 'Pick a new hairstyle.'), ('department-store', 'Department Store', 'Spend play money on clothes, games and more.'), ('play-center', 'Arcade', 'Play math, spelling, clock and driving games.'), ('rec-center', 'Rec Center', 'Play soccer, basketball, tennis and more.')]
+ ('play-waste', 'Sort recycling', 'Bins for plastic, cans, and paper, with recycling to sort'), ('play-pizza', 'Make a pizza', 'Pizza dough with bowls of sauce, cheese, and pepperoni'), ('play-art', 'Paint a picture', 'Three pictures to paint: a hot air balloon, flowers, and a sailboat')]
+places = [('vet-clinic', 'Vet Clinic', 'Feed, weigh, brush, and bathe cats and dogs.'), ('hospital', 'Hospital', 'Help with checkups, scans, and surgery.'), ('school', 'School', 'Drive a robot, read a clock, test materials, play music, and paint.'),
+ ('restaurant', 'Restaurant', 'Cook as the chef or order a meal.'), ('community-cafe', 'Community Cafe', 'Follow a recipe, bake, and pack food for families.'), ('waste', 'Waste and Recycling Center', 'Sort recycling, make compost, and see where trash goes.'),
+ ('police', 'Police Station', 'Find lost things and take lost pets home.'), ('hair-salon', 'Hair Salon', 'Pick a new hairstyle.'), ('department-store', 'Department Store', 'Spend play money on clothes, games, and more.'), ('play-center', 'Arcade', 'Play math, spelling, clock, and driving games.'), ('rec-center', 'Rec Center', 'Play soccer, basketball, tennis, and more.')]
 page('/games/my-town/', 'My Town: free learning game for kindergarten to 3rd grade | Snug Harbor Games', 'My Town is a free online game from Snug Harbor Games for ages 5 to 10. Kids try real jobs and practice math, reading, and science at home, homeschool, or school.', f'''
 <section class="hero"><div class="wrap center"><h1>My Town</h1><p class="big">Learn, play, and help out around town.</p><p class="ages">Ages 5 to 10</p><p class="btns">{btn('/my-town/', 'Play', 'green large', PLAY)}</p><p class="small">Play on a computer, iPad, or phone. There is nothing to download.</p></div></section>
 <section class="band" id="inside"><div class="wrap"><h2>Look inside</h2><p>Kids try real jobs and help people around town.</p>
 <div class="inside-pics">{''.join(f'<figure>{pic(p, a)}<figcaption>{t}</figcaption></figure>' for p, t, a in shots)}</div></div></section>
 <section class="band green" id="places"><div class="wrap"><h2>Places to visit</h2><p>Kids choose where to go. Each building has different things to do.</p>
-<ul class="town">{''.join(f'<li><img src="/img/b-{i}.webp" alt="" loading="lazy"><div><h3>{t}</h3><p>{w}</p></div></li>' for i, t, w in places)}</ul></div></section>
+<ul class="town">{''.join(f'<li><img src="/img/b-{i}.webp?v=2" alt="" loading="lazy"><div><h3>{t}</h3><p>{w}</p></div></li>' for i, t, w in places)}</ul></div></section>
 <section class="band" id="learn"><div class="wrap"><h2>What kids learn</h2><p>My Town is for kindergarten, 1st, 2nd, and 3rd grade. In the arcade games, math and spelling get harder or easier to fit your child.</p>
 <fieldset class="who grades"><legend>Pick a grade to see what kids practice</legend><div>{''.join(f'<label><input type="radio" name="grade" id="g{i}" autocomplete="off"><span>{n}</span></label>' for i, (n, _) in enumerate(picks))}</div></fieldset>
 <ul class="subjects">{''.join(f'<li>{icon(a["h"])}{e(a["h"])}</li>' for a in F['areas'])}</ul>
