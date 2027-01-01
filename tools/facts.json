@@ -67,6 +67,7 @@
     "Learn what X-rays, CT scans, and MRIs show",
     "Compare a healthy scan with a patient's scan",
     "Learn why doctors scrub their hands for 20 seconds",
+    "Look left, right, and left again before crossing a street",
     "See how a surgeon helps a patient, with no blood",
     "Learn how warming up and exercise help a hurt arm or leg get stronger"
    ]
@@ -247,6 +248,19 @@
      "National Health Education Standards",
      "Standard 7",
      "Practice healthy habits, such as washing hands."
+    ]
+   },
+   {
+    "h": "Health and the body",
+    "p": [
+     "Look left, right, and left again, then help people use a crosswalk.",
+     "<b>Health: Prevention and Risk Management&nbsp;2</b><br>Explain how to be safe when walking near cars.",
+     "<b>Essential Skill:</b> Self-Management"
+    ],
+    "us": [
+     "National Health Education Standards",
+     "Standard 7",
+     "Practice safe habits, such as crossing a street with care."
     ]
    },
    {
