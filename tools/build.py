@@ -70,7 +70,7 @@ page('/', 'Snug Harbor Games | Free learning games for kids', 'Free online games
   <div><h1>Snug Harbor Games</h1><p class="big">We make free learning games for kids.</p><p>Designed by educators for home, homeschool, the classroom, and after school.</p></div>
 </div></section>
 <section class="wrap" id="games"><h2>Our games</h2>
-<article class="card game"><a href="/games/my-town/" tabindex="-1" aria-hidden="true">{pic('my-town-title', '', 1200, 750, False).replace('.webp', '.webp?v=2')}</a>
+<article class="card game"><a href="/games/my-town/" tabindex="-1" aria-hidden="true">{pic('my-town-title', '', 1200, 750, False).replace('.webp', '.webp?v=3')}</a>
   <div><h3>My Town</h3><p class="ages">Ages 5 to 10</p><p>Explore a town, try real jobs, and help people. Care for pets, bake a cake, drive a robot, paint a picture, and more.</p>
   <p class="btns">{btn('/my-town/', 'Play', 'green', PLAY)}{btn('/games/my-town/', 'See inside', 'blue')}</p></div></article>
 <div class="card soon">{pic('dog-blocks', 'A black dog resting on toy blocks', 440, 466)}<h3>More games coming soon</h3></div>
@@ -100,6 +100,7 @@ more = lambda h, inside: f'<details><summary>{h}</summary><div class="inside">{i
 # ---- My Town. Each part has its own color, so inside pictures and outside pictures never run together. In What kids learn only the picked grade shows, and the standards stay hidden until asked for
 picks = [(n, grade(g)) for n, g in zip(names, F['grades'])] + [('All grades', areas)]
 # real jobs and helping people first, in pictures a parent understands at a glance (Mac, Dec 29, 2026)
+newpic = lambda p, a: pic(p, a).replace('.webp', '.webp?v=2')   # raise the number when the pictures are taken again
 shots = [('play-vet', 'Care for pets', 'The Vet Clinic, with cats and dogs waiting for care'), ('play-doctor', 'Examine a patient', 'A patient in the exam room, with a chart, a stethoscope, and a thermometer'), ('play-food-box', 'Box food for families in need', 'A Food Share list, shelves of food, and an open box'),
  ('play-engineer', 'Follow the engineering design process', 'The steps Ask, Plan, Create, and Test, with a bulldozer digging a hole'), ('play-science', 'Test materials like a scientist', 'A watering can pouring water on a plastic umbrella in the science lab'), ('play-map', 'Use a map to take a lost pet home', 'A town map with a lost pet and directions to follow')]
 places = [('vet-clinic', 'Vet Clinic', 'Feed, weigh, brush, and bathe cats and dogs.'), ('hospital', 'Hospital', 'Help with checkups, scans, and surgery.'), ('school', 'School', 'Drive a robot, read a clock, test materials, play music, and paint.'),
@@ -108,7 +109,7 @@ places = [('vet-clinic', 'Vet Clinic', 'Feed, weigh, brush, and bathe cats and d
 page('/games/my-town/', 'My Town: free learning game for kindergarten to 3rd grade | Snug Harbor Games', 'My Town is a free online game from Snug Harbor Games for ages 5 to 10. Kids try real jobs and practice math, reading, and science at home, homeschool, or school.', f'''
 <section class="hero"><div class="wrap center"><h1>My Town</h1><p class="big">Learn, play, and help out around town.</p><p class="ages">Ages 5 to 10</p><p class="btns">{btn('/my-town/', 'Play', 'green large', PLAY)}</p><p class="small">Play on a computer, iPad, or phone. There is nothing to download.</p></div></section>
 <section class="band" id="inside"><div class="wrap"><h2>Look inside</h2><p>Kids try real jobs and help people around town.</p>
-<div class="inside-pics">{''.join(f'<figure>{pic(p, a)}<figcaption>{t}</figcaption></figure>' for p, t, a in shots)}</div></div></section>
+<div class="inside-pics">{''.join(f'<figure>{newpic(p, a)}<figcaption>{t}</figcaption></figure>' for p, t, a in shots)}</div></div></section>
 <section class="band green" id="places"><div class="wrap"><h2>Places to visit</h2><p>Kids choose where to go. Each building has different things to do.</p>
 <ul class="town">{''.join(f'<li><img src="/img/b-{i}.webp?v=2" alt="" loading="lazy"><div><h3>{t}</h3><p>{w}</p></div></li>' for i, t, w in places)}</ul></div></section>
 <section class="band" id="learn"><div class="wrap"><h2>What kids learn</h2><p>My Town is for kindergarten, 1st, 2nd, and 3rd grade. In the arcade games, math and spelling get harder or easier to fit your child.</p>
