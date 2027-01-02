@@ -4,6 +4,7 @@
    "h": "Math",
    "li": [
     "Add and subtract, starting with small numbers",
+    "Count flowers to fill an order",
     "Find the missing number in a problem",
     "Practice times tables when ready",
     "Learn what a clock’s short and long hands show, set them, and work out what time it will be later",
@@ -29,7 +30,8 @@
     "Test materials to find the best one for an umbrella, a window, or a pillow",
     "Learn words like waterproof, transparent, flexible, and reflective",
     "See what happens when a test does not work, then try again",
-    "Plant seeds, then give them water and sunlight so they grow"
+    "Plant seeds, then give them water and sunlight so they grow",
+    "See how bees carry pollen so flowers turn into fruit"
    ]
   },
   {
@@ -158,6 +160,19 @@
      "Common Core Math",
      "K.OA.A.2",
      "Add and subtract within 10, with objects or drawings to help."
+    ]
+   },
+   {
+    "h": "Math",
+    "p": [
+     "Read an order, then count out the right flowers for a bouquet.",
+     "<b>Number and Quantity, K.CC.B</b><br>Count to find out how many there are.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ],
+    "us": [
+     "Common Core Math",
+     "K.CC.B.5",
+     "Count out the right number of things, up to 20."
     ]
    },
    {
@@ -342,6 +357,19 @@
      "Common Core Math",
      "1.OA.C.6",
      "Add and subtract within 20."
+    ]
+   },
+   {
+    "h": "Math",
+    "p": [
+     "Solve a flower order like “6 flowers in all. 2 are sunflowers. The rest are pink tulips.”",
+     "<b>Algebra and Functions, 1.OA.A</b><br>Solve word problems with addition and subtraction.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ],
+    "us": [
+     "Common Core Math",
+     "1.OA.A.1",
+     "Use addition and subtraction within 20 to solve word problems."
     ]
    },
    {
@@ -604,6 +632,19 @@
      "Next Generation Science Standards",
      "2-LS2-1",
      "Find out if plants need sunlight and water to grow."
+    ]
+   },
+   {
+    "h": "Science",
+    "p": [
+     "Fly a bee from flower to flower and see the flowers turn into fruit.",
+     "<b>Life Science&nbsp;1</b><br>Learn how animals help plants by carrying pollen.",
+     "<b>Essential Skill:</b> Critical Thinking"
+    ],
+    "us": [
+     "Next Generation Science Standards",
+     "2-LS2-2",
+     "Show how an animal carries pollen from plant to plant."
     ]
    },
    {
