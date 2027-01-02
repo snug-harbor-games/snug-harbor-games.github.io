@@ -70,7 +70,7 @@ page('/', 'Snug Harbor Games | Free learning games for kids', 'Free online games
   <div><h1>Snug Harbor Games</h1><p class="big">We make free learning games for kids.</p><p>Designed by educators for home, homeschool, the classroom, and after school.</p></div>
 </div></section>
 <section class="wrap" id="games"><h2>Our games</h2>
-<article class="card game"><a href="/games/my-town/" tabindex="-1" aria-hidden="true">{pic('my-town-title', '', 1200, 750, False).replace('.webp', '.webp?v=3')}</a>
+<article class="card game"><a href="/games/my-town/" tabindex="-1" aria-hidden="true">{pic('my-town-title', '', 1200, 750, False).replace('.webp', '.webp?v=4')}</a>
   <div><h3>My Town</h3><p class="ages">Ages 5 to 11</p><p>Explore a town, try real jobs, and help people. Care for pets, bake a cake, drive a robot, paint a picture, and more.</p>
   <p class="btns">{btn('/my-town/', 'Play', 'green', PLAY)}{btn('/games/my-town/', 'See inside', 'blue')}</p></div></article>
 <div class="card soon">{pic('dog-blocks', 'A black dog resting on toy blocks', 440, 466)}<h3>More games coming soon</h3></div>
@@ -100,12 +100,12 @@ more = lambda h, inside: f'<details><summary>{h}</summary><div class="inside">{i
 # ---- My Town. Each part has its own color, so inside pictures and outside pictures never run together. In What kids learn only the picked grade shows, and the standards stay hidden until asked for
 picks = [(n, grade(g)) for n, g in zip(names, F['grades'])] + [('All grades', areas)]
 # real jobs and helping people first, in pictures a parent understands at a glance (Mac, Dec 29, 2026)
-newpic = lambda p, a: pic(p, a).replace('.webp', '.webp?v=2')   # raise the number when the pictures are taken again
+newpic = lambda p, a: pic(p, a, 900, 560).replace('.webp', '.webp?v=3')   # raise the number when the pictures are taken again
 shots = [('play-vet', 'Care for pets', 'The Vet Clinic, with cats and dogs waiting for care'), ('play-doctor', 'Examine a patient', 'A patient in the exam room, with a chart, a stethoscope, and a thermometer'), ('play-food-box', 'Box food for families in need', 'A Food Share list, shelves of food, and an open box'),
  ('play-engineer', 'Follow the engineering design process', 'The steps Ask, Plan, Create, and Test, with a bulldozer digging a hole'), ('play-science', 'Test materials like a scientist', 'A watering can pouring water on a plastic umbrella in the science lab'), ('play-map', 'Use a map to take a lost pet home', 'A town map with a lost pet and directions to follow')]
 places = [('vet-clinic', 'Vet Clinic', 'Feed, weigh, brush, and bathe cats and dogs.'), ('hospital', 'Hospital', 'Help with checkups, scans, and surgery.'), ('school', 'School', 'Drive a robot, read a clock, test materials, play music, and paint.'),
  ('restaurant', 'Restaurant', 'Cook as the chef or order a meal.'), ('community-cafe', 'Community Cafe', 'Follow a recipe, bake, and pack food for families.'), ('waste', 'Waste and Recycling Center', 'Sort recycling, make compost, and see where trash goes.'),
- ('police', 'Police Station', 'Find lost things and take lost pets home.'), ('hair-salon', 'Hair Salon', 'Pick a new hairstyle.'), ('department-store', 'Department Store', 'Spend play money on clothes, games, and more.'), ('play-center', 'Arcade', 'Play math, spelling, clock, and driving games.'), ('rec-center', 'Rec Center', 'Play soccer, basketball, tennis, and more.')]
+ ('police', 'Police Station', 'Find lost things, help people cross the street, and take lost pets home.'), ('garden-center', 'Garden Center', 'Grow food from seeds, fill flower orders, and help bees.'), ('hair-salon', 'Hair Salon', 'Wash your hair, then pick a new style and color.'), ('department-store', 'Department Store', 'Spend play money on clothes, games, and more.'), ('play-center', 'Arcade', 'Play math, spelling, clock, and driving games.'), ('rec-center', 'Rec Center', 'Play soccer, basketball, tennis, and more.')]
 page('/games/my-town/', 'My Town: free learning game for kindergarten to 3rd grade | Snug Harbor Games', 'My Town is a free online game from Snug Harbor Games for ages 5 to 11. Kids try real jobs and practice math, reading, and science at home, homeschool, or school.', f'''
 <section class="hero"><div class="wrap center"><h1>My Town</h1><p class="big">Learn, play, and help out around town.</p><p class="ages">Ages 5 to 11</p><p class="btns">{btn('/my-town/', 'Play', 'green large', PLAY)}</p><p class="small">Play on a computer, iPad, or phone. There is nothing to download.</p></div></section>
 <section class="band" id="inside"><div class="wrap"><h2>Look inside</h2><p>Kids try real jobs and help people around town.</p>
@@ -127,7 +127,7 @@ page('/games/my-town/', 'My Town: free learning game for kindergarten to 3rd gra
 {more('Questions to ask after playing', '<ul><li>What job did you try?</li><li>Who did you help?</li><li>What did you do first? What came next?</li></ul>')}
 </div></section>
 <section class="band" id="know"><div class="wrap"><h2>Good to know</h2>
-<div class="card space">{pic('play-space', 'The space game: the problem 4 + 1, three rocks with numbers, and a small spaceship shooting lasers at the rock that says 5', 960, 666)}<div><h3>One arcade game has lasers</h3><p>In this math game, a small spaceship shoots lasers at the rock with the right answer. It also shoots at flying saucers and other ships, and some shoot back.</p><p>There are no people in this game.</p></div></div></div></section>
+<div class="card space">{pic('play-space', 'The space game: an addition problem, three rocks with numbers, and a small spaceship shooting lasers', 960, 666).replace('.webp', '.webp?v=2')}<div><h3>One arcade game has lasers</h3><p>In this math game, a small spaceship shoots lasers at the rock with the right answer. It also shoots at flying saucers and other ships, and some shoot back.</p><p>There are no people in this game.</p></div></div></div></section>
 {SAFELINE}
 ''', share='share-my-town.jpg', extra=ld({'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'My Town', 'url': BASE + '/my-town/', 'image': BASE + '/share-my-town.jpg', 'description': 'A free learning game where kids explore a town, try real jobs, and help people.', 'gamePlatform': 'Web browser', 'applicationCategory': 'Game', 'operatingSystem': 'Any', 'audience': {'@type': 'PeopleAudience', 'suggestedMinAge': 5, 'suggestedMaxAge': 11}, 'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'}, 'publisher': {'@type': 'Organization', 'name': 'Snug Harbor Games'}}))
 
